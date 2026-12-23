@@ -11,6 +11,12 @@ npm run build    # 타입 검사 후 dist/ 에 빌드
 npm run preview  # 빌드 결과 확인
 ```
 
+## 배포
+
+`main` 브랜치에 push하면 `.github/workflows/deploy.yml`이 빌드해서 GitHub Pages에 올립니다. 저장소 Settings → Pages → Source가 `GitHub Actions`로 설정되어 있어야 합니다.
+
+주소: https://minsungchu.github.io/claude-skill-collection/
+
 ## 구성
 
 | 경로 | 역할 |
