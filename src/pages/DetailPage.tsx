@@ -2,7 +2,7 @@ import { useEffect, useState, type CSSProperties } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ReviewForm } from '../components/ReviewForm';
 import { Stars } from '../components/Stars';
-import { CATEGORY_COLOR, getSkill, githubUrl, installCommand } from '../data/skills';
+import { CATEGORY_COLOR, getSkill, githubUrl, installCommand, isOfficial } from '../data/skills';
 import { removeReview, statsOf, useReviews } from '../lib/reviews';
 
 const dateFormat = new Intl.DateTimeFormat('ko-KR', { dateStyle: 'medium' });
@@ -63,6 +63,7 @@ export function DetailPage() {
           <span className="category">
             <span className="category-dot" aria-hidden="true" />
             {skill.category}
+            <span className="category-topic">{skill.topic}</span>
           </span>
           {stats.count > 0 ? (
             <a href="#reviews" className="detail-rating">
@@ -132,7 +133,9 @@ export function DetailPage() {
           <button type="button" className="button" onClick={copyCommand}>
             {copied ? '복사됨' : '설치 명령 복사'}
           </button>
-          <p className="side-note">설치 전에 GitHub에서 SKILL.md와 스크립트 내용을 확인하세요.</p>
+          <p className="side-note">
+            이 사이트는 스킬의 안전성을 검증하지 않습니다. 설치 전에 GitHub에서 SKILL.md와 스크립트 내용을 확인하세요.
+          </p>
           <a className="button is-primary" href={githubUrl(skill)} target="_blank" rel="noreferrer">
             GitHub에서 보기
           </a>
@@ -140,6 +143,10 @@ export function DetailPage() {
             <div>
               <dt>저장소</dt>
               <dd>{skill.repo}</dd>
+            </div>
+            <div>
+              <dt>출처</dt>
+              <dd>{isOfficial(skill) ? 'Anthropic 공식' : '커뮤니티'}</dd>
             </div>
             <div>
               <dt>추가한 날</dt>

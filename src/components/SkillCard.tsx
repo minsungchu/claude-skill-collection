@@ -21,6 +21,7 @@ export function SkillCard({ skill, stats }: SkillCardProps) {
           <span className="category">
             <span className="category-dot" aria-hidden="true" />
             {skill.category}
+            <span className="category-topic">{skill.topic}</span>
           </span>
           {stats.count > 0 ? (
             <span className="card-rating">

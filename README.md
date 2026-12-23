@@ -21,7 +21,8 @@ npm run preview  # 빌드 결과 확인
 
 | 경로 | 역할 |
 | --- | --- |
-| `src/data/skills.ts` | 스킬 데이터와 카테고리. 스킬을 추가할 때 이 파일만 수정합니다. |
+| `src/data/catalog.ts` | 스킬 목록. 스킬을 추가할 때 이 파일을 수정합니다. |
+| `src/data/skills.ts` | 데이터 형식, 카테고리와 주제 정의 |
 | `src/lib/filter.ts` | 검색, 필터, 정렬 로직 |
 | `src/lib/reviews.ts` | 리뷰 저장소 |
 | `src/pages/ListPage.tsx` | 카드 목록 화면 |
@@ -31,11 +32,28 @@ npm run preview  # 빌드 결과 확인
 
 기술 스택은 Vite, React, TypeScript입니다. 주소는 해시 라우팅(`#/skill/<id>`)을 써서 GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있습니다.
 
+## 스킬 목록
+
+`src/data/catalog.ts`에 스킬 104개가 들어 있습니다. 2026-12-23에 아래 저장소를 내려받아 각 SKILL.md의 이름과 경로를 확인했고, 설명은 SKILL.md의 description을 한국어로 요약했습니다.
+
+| 저장소 | 구분 |
+| --- | --- |
+| `anthropics/claude-plugins-official` | Anthropic 공식 플러그인 마켓플레이스 |
+| `anthropics/knowledge-work-plugins` | Anthropic 공식 |
+| `anthropics/skills` | Anthropic 공식 |
+| `obra/superpowers`, `mattpocock/skills`, `vercel-labs/agent-skills`, `trailofbits/skills`, `wshobson/agents`, `ComposioHQ/awesome-claude-skills` | 커뮤니티 |
+
+분류는 카테고리 3개와 그 안의 주제로 나눕니다.
+
+- 개발: 기획, 디자인, 구현, 아키텍처, 리뷰, 배포
+- 코드 분석: 아키텍처 분석, 코드 스타일 분석, 리뷰
+- 작업 정리·공유: 일정관리, 작업관리, 리포팅, 메신저
+
+이 사이트는 스킬의 안전성을 검증하지 않습니다. 설치 전에 원문을 확인해야 합니다.
+
 ## 스킬 추가
 
-`src/data/skills.ts`의 `SKILLS` 배열에 항목을 추가합니다. 같은 저장소의 스킬은 `fromRepo('owner/repo', '추가한 날짜', [...])` 안에 넣으면 `id`, GitHub 링크, 설치 명령이 자동으로 만들어집니다.
-
-현재 들어 있는 19개는 샘플 데이터입니다. 설명은 각 저장소의 SKILL.md를 요약한 것이므로 공개 전에 원문과 대조해야 합니다.
+`src/data/catalog.ts`의 배열에 항목을 추가합니다. `repo`, `branch`, `path`로 GitHub 링크와 설치 명령이 만들어집니다. 카테고리와 주제는 `src/data/skills.ts`의 `TOPICS`에 정의된 값을 씁니다.
 
 ## 리뷰 저장 방식
 
