@@ -34,14 +34,14 @@ npm run preview  # 빌드 결과 확인
 
 ## 스킬 목록
 
-`src/data/catalog.ts`에 스킬 104개가 들어 있습니다. 2026-12-23에 아래 저장소를 내려받아 각 SKILL.md의 이름과 경로를 확인했고, 설명은 SKILL.md의 description을 한국어로 요약했습니다.
+`src/data/catalog.ts`에 스킬 111개가 들어 있습니다. 2026-12-23에 아래 저장소를 내려받아 각 SKILL.md의 이름과 경로를 확인했고, 설명은 SKILL.md의 description을 한국어로 요약했습니다.
 
 | 저장소 | 구분 |
 | --- | --- |
 | `anthropics/claude-plugins-official` | Anthropic 공식 플러그인 마켓플레이스 |
 | `anthropics/knowledge-work-plugins` | Anthropic 공식 |
 | `anthropics/skills` | Anthropic 공식 |
-| `obra/superpowers`, `mattpocock/skills`, `vercel-labs/agent-skills`, `trailofbits/skills`, `wshobson/agents`, `ComposioHQ/awesome-claude-skills` | 커뮤니티 |
+| `obra/superpowers`, `mattpocock/skills`, `vercel-labs/agent-skills`, `trailofbits/skills`, `wshobson/agents`, `ComposioHQ/awesome-claude-skills`, `facebook/astryx`, `Nutlope/hallmark`, `21st-dev/magic-mcp`, `lucasmarkes/hairline`, `heydamir/unslop` | 커뮤니티 |
 
 분류는 카테고리 3개와 그 안의 주제로 나눕니다.
 

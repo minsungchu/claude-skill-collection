@@ -1684,5 +1684,122 @@ export const CATALOG: Skill[] = [
     "summary": "Claude Code의 Telegram 채널을 설정합니다.",
     "description": "봇 토큰을 저장하고 접근 정책을 검토합니다. Telegram 연결을 설정하거나 채널 상태를 확인할 때 사용합니다.",
     "addedAt": "2026-12-23"
+  },
+  {
+    "id": "facebook-astryx--plugins-astryx-skills-astryx",
+    "name": "astryx",
+    "repo": "facebook/astryx",
+    "branch": "main",
+    "path": "plugins/astryx/skills/astryx",
+    "category": "개발",
+    "topic": "디자인",
+    "tags": [
+      "Meta",
+      "React",
+      "디자인 시스템"
+    ],
+    "summary": "Meta의 디자인 시스템이자 UI 라이브러리인 Astryx로 UI를 만듭니다.",
+    "description": "astryx 명령으로 Astryx 디자인 시스템을 사용합니다. UI를 만들거나 고칠 때, 컴포넌트·레이아웃·스타일·테마를 정할 때, @astryxdesign 패키지를 쓰는 프로젝트에서 사용합니다.",
+    "addedAt": "2026-12-23"
+  },
+  {
+    "id": "nutlope-hallmark--skills-hallmark",
+    "name": "hallmark",
+    "repo": "Nutlope/hallmark",
+    "branch": "main",
+    "path": "skills/hallmark",
+    "category": "개발",
+    "topic": "디자인",
+    "tags": [
+      "웹 디자인",
+      "테마",
+      "AI 티 줄이기"
+    ],
+    "summary": "생성된 티가 나지 않는 웹사이트와 새 페이지를 디자인합니다.",
+    "description": "새로운 것을 만들거나 디자인해 달라고 할 때 사용합니다. 기존 디자인에는 Hallmark를 직접 지정했을 때만 적용하며, `/hallmark redesign <경로>` 형식으로 다시 디자인할 수 있습니다.",
+    "addedAt": "2026-12-23"
+  },
+  {
+    "id": "21st-dev-magic-mcp--skills-21st-cli-use",
+    "name": "21st-cli-use",
+    "repo": "21st-dev/magic-mcp",
+    "branch": "main",
+    "path": "skills/21st-cli-use",
+    "category": "개발",
+    "topic": "디자인",
+    "tags": [
+      "21st.dev MCP",
+      "UI 컴포넌트",
+      "템플릿"
+    ],
+    "summary": "21st.dev에서 컴포넌트, 테마, 템플릿을 찾아 코드를 가져오거나 설치합니다.",
+    "description": "21st MCP 도구나 21st CLI로 21st.dev 카탈로그를 검색합니다. 특정 컴포넌트의 코드를 받거나 팀 컴포넌트를 설치할 때 사용합니다.",
+    "addedAt": "2026-12-23"
+  },
+  {
+    "id": "21st-dev-magic-mcp--skills-21st-ui-build",
+    "name": "21st-ui-build",
+    "repo": "21st-dev/magic-mcp",
+    "branch": "main",
+    "path": "skills/21st-ui-build",
+    "category": "개발",
+    "topic": "디자인",
+    "tags": [
+      "21st.dev MCP",
+      "UI 구현"
+    ],
+    "summary": "프로젝트의 디자인 맥락과 21st 참고 자료를 바탕으로 실제 UI를 만듭니다.",
+    "description": "기존 웹 프로젝트에서 페이지, 섹션, 컴포넌트를 구현하거나 반응형으로 다시 디자인하거나 시각적으로 다듬을 때 사용합니다. 프로젝트의 기존 컴포넌트와 디자인 맥락을 활용합니다.",
+    "addedAt": "2026-12-23"
+  },
+  {
+    "id": "lucasmarkes-hairline--skills-hairline-create",
+    "name": "hairline-create",
+    "repo": "lucasmarkes/hairline",
+    "branch": "main",
+    "path": "skills/hairline-create",
+    "category": "개발",
+    "topic": "디자인",
+    "tags": [
+      "라인 애니메이션",
+      "아이소메트릭",
+      "포인터 반응"
+    ],
+    "summary": "포인터에 반응하는 아이소메트릭 라인 그림을 새로 그립니다.",
+    "description": "아이디어를 주면 Hairline 방식의 아이소메트릭 라인 그림 하나를 그려, 단독으로 동작하는 HTML 파일 하나로 건네줍니다.",
+    "addedAt": "2026-12-23"
+  },
+  {
+    "id": "lucasmarkes-hairline--skills-hairline-adopt",
+    "name": "hairline-adopt",
+    "repo": "lucasmarkes/hairline",
+    "branch": "main",
+    "path": "skills/hairline-adopt",
+    "category": "개발",
+    "topic": "디자인",
+    "tags": [
+      "라인 애니메이션",
+      "SVG 변환"
+    ],
+    "summary": "가지고 있는 SVG를 포인터에 반응하는 라인 그림으로 바꿉니다.",
+    "description": "아이콘, 로고, 일러스트 같은 SVG를 읽어 Hairline 방식의 아이소메트릭 라인 그림으로 다시 만들고, 포인터에 반응하는 동작을 넣습니다.",
+    "addedAt": "2026-12-23"
+  },
+  {
+    "id": "heydamir-unslop--skills-unslop",
+    "name": "unslop",
+    "repo": "heydamir/unslop",
+    "branch": "main",
+    "path": "skills/unslop",
+    "category": "개발",
+    "topic": "디자인",
+    "tags": [
+      "AI 티 줄이기",
+      "UI 다듬기",
+      "9단계"
+    ],
+    "summary": "AI가 만든 티가 나는 UI를 고유한 성격을 가진 디자인으로 고칩니다.",
+    "description": "제품 자체에서 방향을 찾은 뒤 간격, 색, 아이콘, 문구, 글꼴, 레이아웃, 세부 요소, 시각물, 모션 순서로 9단계에 걸쳐 수정합니다. 화면이 AI로 생성한 것처럼 보이지 않게 다듬거나 다시 디자인할 때 사용합니다.",
+    "addedAt": "2026-12-23"
   }
 ];
