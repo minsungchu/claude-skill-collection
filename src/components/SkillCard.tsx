@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
-import { CATEGORY_COLOR, formatInstalls, type Skill } from '../data/skills';
+import { CATEGORY_COLOR, formatCount, type Skill } from '../data/skills';
 import type { ReviewStats } from '../lib/reviews';
 
 interface SkillCardProps {
@@ -16,9 +16,11 @@ export function SkillCard({ skill, stats }: SkillCardProps) {
       <Link to={`/skill/${skill.id}`} className="card-link">
         <p className="card-repo">
           <span>{skill.repo}</span>
-          {skill.installs !== undefined && (
-            <span className="card-installs">설치 {formatInstalls(skill.installs)}</span>
-          )}
+          <span className="card-installs">
+            {skill.installs !== undefined
+              ? `설치 ${formatCount(skill.installs)}`
+              : `저장소 별 ${formatCount(skill.repoStars)}`}
+          </span>
         </p>
         <h2 className="card-name">{skill.name}</h2>
         <p className="card-summary">{skill.summary}</p>

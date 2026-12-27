@@ -633,6 +633,45 @@ textarea {
   word-break: break-all;
 }
 
+.examples {
+  display: grid;
+  gap: 8px;
+  max-width: 42em;
+}
+
+.examples li {
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--category);
+  border-radius: var(--radius);
+  line-height: 1.6;
+}
+
+.examples code {
+  font-family: var(--mono);
+  font-size: 0.9em;
+  color: var(--accent);
+  word-break: break-all;
+}
+
+.side-heading {
+  margin-top: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.facts.is-popularity {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.facts.is-popularity dd {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
 .tags {
   display: flex;
   flex-wrap: wrap;

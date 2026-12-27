@@ -23,10 +23,16 @@ export interface Skill {
   description: string;
   /** 어디에 쓰나: 이 스킬이 맞는 상황 */
   useCases: string[];
-  /** 이렇게 씁니다: 호출 방법, 예시 요청, 준비물. `코드`는 백틱으로 표시 */
+  /** 활용 예시: Claude Code에 그대로 입력할 수 있는 요청이나 명령. `코드`는 백틱으로 표시 */
+  examples: string[];
+  /** 이렇게 씁니다: 호출 방법, 진행 순서, 준비물 */
   howTo: string[];
   /** skills.sh 누적 설치 수. 집계에 없는 스킬은 비워 둡니다. */
   installs?: number;
+  /** skills.sh 최근 1주 설치 수 */
+  weeklyInstalls?: number;
+  /** 저장소 전체의 GitHub 별 수 */
+  repoStars: number;
   /** 이 모음에 추가한 날짜 (YYYY-MM-DD) */
   addedAt: string;
 }
@@ -76,8 +82,8 @@ export function githubUrl(skill: Skill): string {
   return `https://github.com/${skill.repo}/tree/${skill.branch}/${skill.path}`;
 }
 
-/** 설치 수를 '139만', '9.3만'처럼 줄여 표시합니다. */
-export function formatInstalls(count: number): string {
+/** 큰 수를 '139만', '9.3만'처럼 줄여 표시합니다. */
+export function formatCount(count: number): string {
   if (count >= 10000) {
     const man = count / 10000;
     return `${man >= 100 ? Math.round(man) : man.toFixed(1).replace(/\.0$/, '')}만`;

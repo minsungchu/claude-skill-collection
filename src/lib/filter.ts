@@ -4,7 +4,7 @@ import { statsOf, type Review } from './reviews';
 export type SortKey = 'installs' | 'name' | 'rating' | 'reviews' | 'recent';
 
 export const SORT_OPTIONS: { value: SortKey; label: string }[] = [
-  { value: 'installs', label: '설치 많은순' },
+  { value: 'installs', label: '인기순' },
   { value: 'name', label: '이름순' },
   { value: 'rating', label: '평점 높은순' },
   { value: 'reviews', label: '리뷰 많은순' },
@@ -84,7 +84,8 @@ export function applyQuery(skills: Skill[], query: Query, reviews: Record<string
   return [...filtered].sort((a, b) => {
     switch (query.sort) {
       case 'installs':
-        return (b.installs ?? 0) - (a.installs ?? 0) || byName(a, b);
+        // 설치 수가 집계된 스킬을 먼저, 그다음은 저장소 별 수 순서로 놓습니다.
+        return (b.installs ?? 0) - (a.installs ?? 0) || b.repoStars - a.repoStars || byName(a, b);
       case 'rating':
         return stats(b).average - stats(a).average || stats(b).count - stats(a).count || byName(a, b);
       case 'reviews':

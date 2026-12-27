@@ -3,7 +3,8 @@ import type { Skill } from './skills';
 /**
  * 스킬 목록. repo, branch, path는 해당 GitHub 저장소를 내려받아 확인한 값입니다.
  * summary, description, useCases, howTo는 각 SKILL.md 원문을 읽고 한국어로 작성했습니다.
- * installs는 skills.sh에 표시된 누적 설치 수입니다(2026-12-27 기준, 상위 600위 안에 있는 스킬만).
+ * installs, weeklyInstalls는 skills.sh의 누적·최근 1주 설치 수입니다(2026-12-27 기준, 상위 600위 안에 있는 스킬만).
+ * repoStars는 저장소 전체의 GitHub 별 수입니다(2026-12-27 기준). 스킬 하나의 수치가 아닙니다.
  */
 export const CATALOG: Skill[] = [
   {
@@ -26,10 +27,15 @@ export const CATALOG: Skill[] = [
       "기능 추가나 동작 변경을 시작하기 전에 방향을 맞출 때"
     ],
     "howTo": [
-      "예시 요청: \"알림 기능을 추가하고 싶어. 먼저 같이 설계해 보자\"",
       "Claude가 코드를 먼저 살펴본 뒤 질문하고, 이해한 내용을 되짚어 확인한 다음 설계 문서를 작성합니다."
     ],
-    "installs": 478570
+    "installs": 478570,
+    "examples": [
+      "\"알림 기능을 추가하고 싶어. 먼저 같이 설계해 보자\"",
+      "\"기존 검색을 필터 검색으로 바꾸려고 해. 구현 전에 요구사항부터 정리하자\""
+    ],
+    "weeklyInstalls": 8117,
+    "repoStars": 344254
   },
   {
     "id": "obra-superpowers--skills-writing-plans",
@@ -51,11 +57,16 @@ export const CATALOG: Skill[] = [
       "다른 사람이나 다른 에이전트가 그대로 따라 할 수 있는 작업 지시서가 필요할 때"
     ],
     "howTo": [
-      "예시 요청: \"이 설계 문서로 구현 계획을 작성해 줘\"",
       "수정할 파일, 함수 이름, 각 작업을 검증할 테스트까지 적힌 작은 작업 단위의 계획 문서가 나옵니다.",
       "작성한 계획은 `executing-plans`나 `subagent-driven-development`로 실행합니다."
     ],
-    "installs": 348710
+    "installs": 348710,
+    "examples": [
+      "\"이 설계 문서로 구현 계획을 작성해 줘\"",
+      "\"로그인에 소셜 로그인을 추가하는 명세가 있어. 단계별 구현 계획으로 만들어 줘\""
+    ],
+    "weeklyInstalls": 6521,
+    "repoStars": 344254
   },
   {
     "id": "mattpocock-skills--skills-engineering-to-spec",
@@ -81,7 +92,13 @@ export const CATALOG: Skill[] = [
       "추가 질문 없이 지금까지의 대화를 문제 정의, 해결안, 사용자 스토리, 구현·테스트 결정, 범위 밖 항목으로 정리합니다.",
       "처음 쓰기 전에 `/setup-matt-pocock-skills`로 이슈 트래커를 설정해야 합니다."
     ],
-    "installs": 960356
+    "installs": 960356,
+    "examples": [
+      "알림 기능을 충분히 논의한 뒤 `/to-spec`을 실행해 명세로 정리하고 이슈로 등록",
+      "버그 원인과 수정 방향을 정한 뒤 `/to-spec`으로 수정 명세 작성"
+    ],
+    "weeklyInstalls": 32683,
+    "repoStars": 358242
   },
   {
     "id": "mattpocock-skills--skills-engineering-grill-with-docs",
@@ -107,7 +124,13 @@ export const CATALOG: Skill[] = [
       "자동으로 실행되지 않는 스킬입니다. `/grill-with-docs` 명령으로 직접 호출합니다.",
       "계획을 설명하면 Claude가 질문을 하나씩 던집니다. 답하는 동안 용어집과 결정 기록이 함께 갱신됩니다."
     ],
-    "installs": 1498776
+    "installs": 1498776,
+    "examples": [
+      "`/grill-with-docs` 결제 모듈을 구독 방식으로 바꾸려는 계획을 검토해 줘",
+      "`/grill-with-docs` 관리자 권한 체계 설계안에서 빠진 결정을 찾아 줘"
+    ],
+    "weeklyInstalls": 37516,
+    "repoStars": 358242
   },
   {
     "id": "mattpocock-skills--skills-engineering-prototype",
@@ -129,10 +152,15 @@ export const CATALOG: Skill[] = [
       "화면이 어떤 모습이어야 할지 여러 안을 눈으로 비교하고 싶을 때"
     ],
     "howTo": [
-      "예시 요청: \"장바구니 상태 로직이 맞는지 프로토타입으로 확인해 줘\"",
       "로직 확인용인지 UI 탐색용인지 먼저 정해 주면 결과물이 그에 맞게 나옵니다. 만든 코드는 버리는 것이 전제입니다."
     ],
-    "installs": 1228870
+    "installs": 1228870,
+    "examples": [
+      "\"장바구니 상태 로직이 맞는지 프로토타입으로 확인해 줘\"",
+      "\"대시보드 첫 화면을 세 가지 배치로 프로토타입 만들어서 비교하게 해 줘\""
+    ],
+    "weeklyInstalls": 32445,
+    "repoStars": 358242
   },
   {
     "id": "anthropics-skills--skills-frontend-design",
@@ -155,10 +183,15 @@ export const CATALOG: Skill[] = [
       "기존 화면의 색, 글꼴, 레이아웃을 다시 잡을 때"
     ],
     "howTo": [
-      "예시 요청: \"동네 서점 소개 페이지를 만들어 줘. 흔한 AI 디자인처럼 보이지 않게\"",
       "제품이 무엇이고 누가 쓰는지 알려 줄수록 좋습니다. Claude가 색·글꼴·레이아웃 계획을 먼저 세우고 검토한 뒤 구현합니다."
     ],
-    "installs": 1301989
+    "installs": 1301989,
+    "examples": [
+      "\"동네 서점 소개 페이지를 만들어 줘. 흔한 AI 디자인처럼 보이지 않게\"",
+      "\"이 관리자 화면이 밋밋해. 색과 글꼴 체계를 다시 잡아 줘\""
+    ],
+    "weeklyInstalls": 30354,
+    "repoStars": 212633
   },
   {
     "id": "vercel-labs-agent-skills--skills-web-design-guidelines",
@@ -180,10 +213,15 @@ export const CATALOG: Skill[] = [
       "배포 전에 UI 코드를 한 번 검수할 때"
     ],
     "howTo": [
-      "예시 요청: \"src/components 아래 UI 코드를 가이드라인 기준으로 검토해 줘\"",
       "검토할 파일이나 패턴을 지정하면 위반 사항을 `파일:줄` 형식으로 나열합니다."
     ],
-    "installs": 1025047
+    "installs": 1025047,
+    "examples": [
+      "\"src/components 아래 UI 코드를 가이드라인 기준으로 검토해 줘\"",
+      "\"배포 전에 로그인 화면의 접근성 문제를 찾아 줘\""
+    ],
+    "weeklyInstalls": 28740,
+    "repoStars": 36411
   },
   {
     "id": "obra-superpowers--skills-test-driven-development",
@@ -205,10 +243,15 @@ export const CATALOG: Skill[] = [
       "테스트가 실제로 올바른 것을 검사하는지 확신하고 싶을 때"
     ],
     "howTo": [
-      "예시 요청: \"TDD로 진행해 줘\"",
       "실패하는 테스트 작성, 실패 확인, 통과하는 최소 코드, 통과 확인, 정리 순서를 반복합니다. 일회용 프로토타입이나 설정 파일은 예외로 둘 수 있습니다."
     ],
-    "installs": 325109
+    "installs": 325109,
+    "examples": [
+      "\"TDD로 진행해 줘\"",
+      "\"쿠폰 할인 계산 기능을 테스트 먼저 작성해서 구현해 줘\""
+    ],
+    "weeklyInstalls": 6482,
+    "repoStars": 344254
   },
   {
     "id": "obra-superpowers--skills-executing-plans",
@@ -229,10 +272,15 @@ export const CATALOG: Skill[] = [
       "하위 에이전트를 여러 개 띄우는 비용을 줄이고 싶을 때"
     ],
     "howTo": [
-      "예시 요청: \"docs/plan.md 계획대로 구현해 줘\"",
       "작업을 하나씩 직접 수행하고, 마지막에 브랜치 전체를 새 맥락에서 한 번 리뷰합니다."
     ],
-    "installs": 302979
+    "installs": 302979,
+    "examples": [
+      "\"docs/plan.md 계획대로 구현해 줘\"",
+      "\"작성해 둔 구현 계획의 3번 작업부터 이어서 진행해 줘\""
+    ],
+    "weeklyInstalls": 6016,
+    "repoStars": 344254
   },
   {
     "id": "obra-superpowers--skills-subagent-driven-development",
@@ -254,10 +302,15 @@ export const CATALOG: Skill[] = [
       "작업마다 별도 검토를 거쳐 품질을 높이고 싶을 때"
     ],
     "howTo": [
-      "예시 요청: \"이 계획을 하위 에이전트로 나눠서 실행해 줘\"",
       "작업마다 새 구현 에이전트를 보내고, 끝날 때마다 명세 준수와 코드 품질을 리뷰한 뒤 마지막에 브랜치 전체를 리뷰합니다."
     ],
-    "installs": 295766
+    "installs": 295766,
+    "examples": [
+      "\"이 계획을 하위 에이전트로 나눠서 실행해 줘\"",
+      "\"계획의 작업 6개가 서로 독립적이야. 작업마다 검토를 거치면서 실행해 줘\""
+    ],
+    "weeklyInstalls": 5982,
+    "repoStars": 344254
   },
   {
     "id": "obra-superpowers--skills-systematic-debugging",
@@ -279,10 +332,15 @@ export const CATALOG: Skill[] = [
       "급해서 추측으로 고치고 싶어질 때"
     ],
     "howTo": [
-      "예시 요청: \"이 테스트가 왜 실패하는지 원인부터 찾아 줘\"",
       "원인 조사, 패턴 분석, 가설 검증, 수정의 4단계를 따릅니다. 원인 조사를 마치기 전에는 수정안을 내지 않습니다."
     ],
-    "installs": 391150
+    "installs": 391150,
+    "examples": [
+      "\"이 테스트가 왜 실패하는지 원인부터 찾아 줘\"",
+      "\"빌드가 CI에서만 실패해. 추측하지 말고 원인을 조사해 줘\""
+    ],
+    "weeklyInstalls": 8558,
+    "repoStars": 344254
   },
   {
     "id": "obra-superpowers--skills-using-git-worktrees",
@@ -304,10 +362,15 @@ export const CATALOG: Skill[] = [
       "여러 작업을 동시에 진행할 때"
     ],
     "howTo": [
-      "예시 요청: \"새 워크트리를 만들어서 이 기능 작업을 시작해 줘\"",
       "이미 분리된 환경인지 먼저 확인하고, 도구가 제공하는 워크트리 기능을 우선 사용합니다. 만든 뒤 의존성 설치 같은 프로젝트 준비까지 합니다."
     ],
-    "installs": 273245
+    "installs": 273245,
+    "examples": [
+      "\"새 워크트리를 만들어서 이 기능 작업을 시작해 줘\"",
+      "\"지금 작업은 그대로 두고, 급한 버그 수정을 별도 작업 공간에서 해 줘\""
+    ],
+    "weeklyInstalls": 5316,
+    "repoStars": 344254
   },
   {
     "id": "obra-superpowers--skills-verification-before-completion",
@@ -332,7 +395,13 @@ export const CATALOG: Skill[] = [
       "설치해 두면 완료를 보고하기 전에 자동으로 적용됩니다.",
       "테스트나 빌드 명령을 그 자리에서 실행한 출력이 있어야 통과했다고 말할 수 있습니다. 이전 실행 결과나 \"될 것 같다\"는 근거로 인정하지 않습니다."
     ],
-    "installs": 329300
+    "installs": 329300,
+    "examples": [
+      "\"수정이 끝났으면 테스트를 실제로 돌려서 결과를 보여 줘\"",
+      "\"커밋하기 전에 빌드와 린트가 통과하는지 확인해 줘\""
+    ],
+    "weeklyInstalls": 7960,
+    "repoStars": 344254
   },
   {
     "id": "mattpocock-skills--skills-engineering-tdd",
@@ -354,10 +423,15 @@ export const CATALOG: Skill[] = [
       "남겨 둘 가치가 있는 테스트를 어디에 어떻게 쓸지 기준이 필요할 때"
     ],
     "howTo": [
-      "예시 요청: \"이 기능을 TDD로 구현해 줘\"",
       "실패하는 테스트를 먼저 쓰고 통과시키는 순서를 반복합니다. 프로젝트에 GLOSSARY.md가 있으면 테스트 이름에 그 용어를 씁니다."
     ],
-    "installs": 1398822
+    "installs": 1398822,
+    "examples": [
+      "\"이 기능을 TDD로 구현해 줘\"",
+      "\"날짜 계산 버그를 재현하는 테스트부터 쓰고 고쳐 줘\""
+    ],
+    "weeklyInstalls": 35932,
+    "repoStars": 358242
   },
   {
     "id": "mattpocock-skills--skills-engineering-diagnosing-bugs",
@@ -379,10 +453,15 @@ export const CATALOG: Skill[] = [
       "가끔만 재현되는 문제를 다룰 때"
     ],
     "howTo": [
-      "예시 요청: \"결제 후 가끔 주문이 중복으로 생겨. 원인을 진단해 줘\"",
       "빠르게 재현되는 확인 루프를 먼저 만들고, 재현과 최소화, 가설, 계측 순서로 진행합니다. 출력에 포함된 비밀 값은 가려서 보여 줍니다."
     ],
-    "installs": 1082152
+    "installs": 1082152,
+    "examples": [
+      "\"결제 후 가끔 주문이 중복으로 생겨. 원인을 진단해 줘\"",
+      "\"배포 후 목록 페이지가 3배 느려졌어. 어디서 느려졌는지 찾아 줘\""
+    ],
+    "weeklyInstalls": 34921,
+    "repoStars": 358242
   },
   {
     "id": "vercel-labs-agent-skills--skills-react-best-practices",
@@ -405,10 +484,15 @@ export const CATALOG: Skill[] = [
       "느린 페이지의 원인을 찾을 때(요청 연쇄, 번들 크기, 재렌더링)"
     ],
     "howTo": [
-      "예시 요청: \"이 페이지를 Vercel React 모범 사례 기준으로 검토하고 고쳐 줘\"",
       "8개 범주 70개 규칙을 영향이 큰 순서로 적용합니다. 요청 연쇄 제거와 번들 크기 축소가 가장 우선입니다."
     ],
-    "installs": 1021371
+    "installs": 1021371,
+    "examples": [
+      "\"이 페이지를 Vercel React 모범 사례 기준으로 검토하고 고쳐 줘\"",
+      "\"상품 목록 컴포넌트의 불필요한 재렌더링을 줄여 줘\""
+    ],
+    "weeklyInstalls": 22802,
+    "repoStars": 36411
   },
   {
     "id": "anthropics-skills--skills-webapp-testing",
@@ -430,10 +514,15 @@ export const CATALOG: Skill[] = [
       "UI 버그를 재현하면서 스크린샷과 브라우저 로그를 볼 때"
     ],
     "howTo": [
-      "예시 요청: \"로컬 서버를 띄우고 로그인 흐름이 동작하는지 테스트해 줘\"",
       "Python Playwright 스크립트를 작성해 실행합니다. 서버 실행과 종료는 함께 들어 있는 `scripts/with_server.py`가 처리합니다."
     ],
-    "installs": 244041
+    "installs": 244041,
+    "examples": [
+      "\"로컬 서버를 띄우고 로그인 흐름이 동작하는지 테스트해 줘\"",
+      "\"회원가입 폼의 오류 메시지가 제대로 나오는지 화면에서 확인하고 스크린샷을 찍어 줘\""
+    ],
+    "weeklyInstalls": 6780,
+    "repoStars": 212633
   },
   {
     "id": "anthropics-skills--skills-mcp-builder",
@@ -455,10 +544,15 @@ export const CATALOG: Skill[] = [
       "이미 만든 MCP 서버의 도구 설계를 개선할 때"
     ],
     "howTo": [
-      "예시 요청: \"우리 주문 조회 API용 MCP 서버를 TypeScript로 만들어 줘\"",
       "조사와 계획, 구현, 검토와 테스트, 평가 작성의 4단계로 진행합니다."
     ],
-    "installs": 163430
+    "installs": 163430,
+    "examples": [
+      "\"우리 주문 조회 API용 MCP 서버를 TypeScript로 만들어 줘\"",
+      "\"사내 위키 검색 API를 Claude가 쓸 수 있게 Python MCP 서버로 만들어 줘\""
+    ],
+    "weeklyInstalls": 3697,
+    "repoStars": 212633
   },
   {
     "id": "mattpocock-skills--skills-engineering-codebase-design",
@@ -480,10 +574,15 @@ export const CATALOG: Skill[] = [
       "테스트하기 쉬운 구조로 바꾸고 싶을 때"
     ],
     "howTo": [
-      "예시 요청: \"이 모듈의 인터페이스를 더 작게 설계해 줘\"",
       "작은 인터페이스 뒤에 많은 동작을 담는 \"깊은 모듈\" 원칙과 그 용어를 기준으로 설계합니다."
     ],
-    "installs": 1112441
+    "installs": 1112441,
+    "examples": [
+      "\"이 모듈의 인터페이스를 더 작게 설계해 줘\"",
+      "\"결제 처리 코드가 여러 파일에 흩어져 있어. 하나의 모듈로 묶는 구조를 설계해 줘\""
+    ],
+    "weeklyInstalls": 38595,
+    "repoStars": 358242
   },
   {
     "id": "mattpocock-skills--skills-engineering-domain-modeling",
@@ -505,10 +604,15 @@ export const CATALOG: Skill[] = [
       "설계를 논의하면서 용어집과 결정 기록을 바로 남기고 싶을 때"
     ],
     "howTo": [
-      "예시 요청: \"주문 도메인의 용어를 정리하면서 설계를 같이 다듬자\"",
       "모호한 표현을 지적하고 예외 상황을 들어 따져 본 뒤, 정해진 내용을 GLOSSARY.md에 바로 기록합니다."
     ],
-    "installs": 1156341
+    "installs": 1156341,
+    "examples": [
+      "\"주문 도메인의 용어를 정리하면서 설계를 같이 다듬자\"",
+      "\"회원, 계정, 사용자라는 말이 섞여 있어. 용어를 정하고 GLOSSARY.md에 적어 줘\""
+    ],
+    "weeklyInstalls": 36477,
+    "repoStars": 358242
   },
   {
     "id": "obra-superpowers--skills-requesting-code-review",
@@ -530,10 +634,15 @@ export const CATALOG: Skill[] = [
       "막혔을 때 새로운 시각이 필요할 때"
     ],
     "howTo": [
-      "예시 요청: \"방금 구현한 기능을 코드 리뷰해 줘\"",
       "리뷰 전용 하위 에이전트에 필요한 맥락만 정리해 보냅니다. 현재 대화 이력은 넘기지 않습니다."
     ],
-    "installs": 322793
+    "installs": 322793,
+    "examples": [
+      "\"방금 구현한 기능을 코드 리뷰해 줘\"",
+      "\"main에 병합하기 전에 이 브랜치 전체를 리뷰받고 싶어\""
+    ],
+    "weeklyInstalls": 5994,
+    "repoStars": 344254
   },
   {
     "id": "obra-superpowers--skills-receiving-code-review",
@@ -555,10 +664,15 @@ export const CATALOG: Skill[] = [
       "리뷰 의견이 불명확하거나 기술적으로 의문스러울 때"
     ],
     "howTo": [
-      "예시 요청: \"이 리뷰 의견들을 검토해서 반영할 것만 반영해 줘\"",
       "의견이 맞는지 코드로 먼저 확인하고, 불명확하면 질문하며, 근거가 있으면 반대 의견을 냅니다."
     ],
-    "installs": 279376
+    "installs": 279376,
+    "examples": [
+      "\"이 리뷰 의견들을 검토해서 반영할 것만 반영해 줘\"",
+      "\"리뷰어가 캐시를 추가하라는데, 정말 필요한지 따져 보고 답해 줘\""
+    ],
+    "weeklyInstalls": 5544,
+    "repoStars": 344254
   },
   {
     "id": "mattpocock-skills--skills-engineering-code-review",
@@ -580,10 +694,15 @@ export const CATALOG: Skill[] = [
       "변경이 팀 코딩 표준과 원래 명세를 모두 지켰는지 확인할 때"
     ],
     "howTo": [
-      "예시 요청: \"main 이후 변경을 리뷰해 줘\"",
       "기준이 되는 커밋이나 브랜치를 알려 주면, 표준 준수와 명세 일치를 각각 다른 하위 에이전트가 검토하고 결과를 나란히 보여 줍니다."
     ],
-    "installs": 1050210
+    "installs": 1050210,
+    "examples": [
+      "\"main 이후 변경을 리뷰해 줘\"",
+      "\"이 브랜치가 이슈 #42의 요구사항을 다 구현했는지 리뷰해 줘\""
+    ],
+    "weeklyInstalls": 38125,
+    "repoStars": 358242
   },
   {
     "id": "vercel-labs-agent-skills--skills-deploy-to-vercel",
@@ -605,11 +724,16 @@ export const CATALOG: Skill[] = [
       "프로젝트를 Vercel에 연결해 git push 배포를 구성할 때"
     ],
     "howTo": [
-      "예시 요청: \"이 앱을 배포하고 링크를 줘\"",
       "기본은 프리뷰 배포입니다. 운영 배포는 명시적으로 요청해야 합니다.",
       "git 원격 저장소, Vercel 연결 상태, Vercel CLI 설치 여부를 확인한 뒤 맞는 방법을 고릅니다."
     ],
-    "installs": 240284
+    "installs": 240284,
+    "examples": [
+      "\"이 앱을 배포하고 링크를 줘\"",
+      "\"프리뷰로 배포해서 팀에 공유할 주소를 만들어 줘\""
+    ],
+    "weeklyInstalls": 9054,
+    "repoStars": 36411
   },
   {
     "id": "obra-superpowers--skills-finishing-a-development-branch",
@@ -631,10 +755,15 @@ export const CATALOG: Skill[] = [
       "작업용 워크트리를 정리할 때"
     ],
     "howTo": [
-      "예시 요청: \"이 브랜치 작업을 마무리해 줘\"",
       "테스트를 다시 확인한 뒤 로컬 병합, PR 생성 같은 선택지를 보여 주고, 고른 방식대로 실행한 다음 정리합니다."
     ],
-    "installs": 270454
+    "installs": 270454,
+    "examples": [
+      "\"이 브랜치 작업을 마무리해 줘\"",
+      "\"구현이 끝났어. PR을 만들지 로컬에서 병합할지 선택지를 보여 줘\""
+    ],
+    "weeklyInstalls": 5296,
+    "repoStars": 344254
   },
   {
     "id": "mattpocock-skills--skills-engineering-improve-codebase-architecture",
@@ -659,7 +788,13 @@ export const CATALOG: Skill[] = [
       "자동으로 실행되지 않는 스킬입니다. `/improve-codebase-architecture` 명령으로 직접 호출합니다.",
       "코드를 탐색해 개선 후보를 HTML 보고서로 보여 줍니다. 그중 하나를 고르면 질문을 통해 구체적인 리팩터링 방향을 정합니다."
     ],
-    "installs": 1419847
+    "installs": 1419847,
+    "examples": [
+      "`/improve-codebase-architecture` 실행 후 보고서에서 후보 하나를 골라 리팩터링 방향 정하기",
+      "`/improve-codebase-architecture` src/billing 폴더만 살펴봐 줘"
+    ],
+    "weeklyInstalls": 38379,
+    "repoStars": 358242
   },
   {
     "id": "anthropics-claude-plugins-official--plugins-claude-code-setup-skills-claude-automation-recommender",
@@ -682,9 +817,13 @@ export const CATALOG: Skill[] = [
       "이미 쓰는 프로젝트에서 놓친 자동화가 있는지 점검할 때"
     ],
     "howTo": [
-      "예시 요청: \"이 저장소에 맞는 Claude Code 자동화를 추천해 줘\"",
       "코드베이스를 읽기만 하고 파일을 바꾸지 않습니다. 훅, 하위 에이전트, 스킬, 플러그인, MCP 서버 추천을 보고서로 냅니다."
-    ]
+    ],
+    "examples": [
+      "\"이 저장소에 맞는 Claude Code 자동화를 추천해 줘\"",
+      "\"우리 프로젝트에 맞는 훅과 MCP 서버를 추천해 줘\""
+    ],
+    "repoStars": 50708
   },
   {
     "id": "anthropics-claude-plugins-official--plugins-claude-md-management-skills-claude-md-improver",
@@ -706,9 +845,13 @@ export const CATALOG: Skill[] = [
       "저장소 여러 곳에 흩어진 CLAUDE.md의 품질을 점검할 때"
     ],
     "howTo": [
-      "예시 요청: \"CLAUDE.md를 점검하고 개선해 줘\"",
       "모든 CLAUDE.md를 찾아 품질 보고서를 먼저 보여 주고, 승인을 받은 뒤에 필요한 부분만 수정합니다."
-    ]
+    ],
+    "examples": [
+      "\"CLAUDE.md를 점검하고 개선해 줘\"",
+      "\"프로젝트 구조가 바뀌었어. CLAUDE.md에서 틀린 부분을 찾아 고쳐 줘\""
+    ],
+    "repoStars": 50708
   },
   {
     "id": "vercel-labs-agent-skills--skills-composition-patterns",
@@ -731,10 +874,15 @@ export const CATALOG: Skill[] = [
       "재사용할 컴포넌트 라이브러리의 구조를 잡을 때"
     ],
     "howTo": [
-      "예시 요청: \"이 Modal 컴포넌트를 합성 패턴으로 리팩터링해 줘\"",
       "복합 컴포넌트, 상태 끌어올리기, 내부 구성 요소 합성 규칙을 우선순위에 따라 적용합니다."
     ],
-    "installs": 526500
+    "installs": 526500,
+    "examples": [
+      "\"이 Modal 컴포넌트를 합성 패턴으로 리팩터링해 줘\"",
+      "\"isLoading, isCompact 같은 속성이 8개나 되는 Card 컴포넌트를 정리해 줘\""
+    ],
+    "weeklyInstalls": 14209,
+    "repoStars": 36411
   },
   {
     "id": "anthropics-knowledge-work-plugins--engineering-skills-tech-debt",
@@ -756,9 +904,13 @@ export const CATALOG: Skill[] = [
       "기술 부채 현황을 팀에 설명할 자료가 필요할 때"
     ],
     "howTo": [
-      "예시 요청: \"이 저장소의 기술 부채를 찾아 우선순위를 매겨 줘\"",
       "코드, 아키텍처, 테스트 등 유형별로 분류하고 우선순위 기준에 따라 정리합니다."
-    ]
+    ],
+    "examples": [
+      "\"이 저장소의 기술 부채를 찾아 우선순위를 매겨 줘\"",
+      "\"다음 분기에 정리할 기술 부채 목록을 영향도 순으로 만들어 줘\""
+    ],
+    "repoStars": 38671
   },
   {
     "id": "anthropics-claude-plugins-official--plugins-claude-security-skills-claude-security",
@@ -781,9 +933,14 @@ export const CATALOG: Skill[] = [
       "다른 스캐너가 낸 SARIF 결과가 실제 문제인지 코드와 대조할 때"
     ],
     "howTo": [
-      "예시 요청: \"이 저장소를 보안 스캔해 줘\" 또는 \"내 브랜치 변경분만 스캔해 줘\"",
       "요청에 맞는 작업(전체 스캔, 변경분 스캔, 결과 분류, 패치 제안)을 골라 진행합니다. 저장소의 위협 모델이 있으면 함께 참고합니다."
-    ]
+    ],
+    "examples": [
+      "\"이 저장소를 보안 스캔해 줘\"",
+      "\"내 브랜치 변경분만 스캔해 줘\"",
+      "\"다른 스캐너가 낸 SARIF 결과가 실제 취약점인지 코드와 대조해 줘\""
+    ],
+    "repoStars": 50708
   },
   {
     "id": "anthropics-knowledge-work-plugins--product-management-skills-sprint-planning",
@@ -807,7 +964,12 @@ export const CATALOG: Skill[] = [
     "howTo": [
       "`/sprint-planning [스프린트 이름 또는 기간]` 형식으로 호출합니다.",
       "팀원과 가용 시간, 스프린트 기간, 백로그를 알려 주면 용량, 스프린트 백로그, 리스크, 완료 기준, 주요 일정이 담긴 계획이 나옵니다."
-    ]
+    ],
+    "examples": [
+      "`/sprint-planning 1월 2주차`",
+      "`/sprint-planning` 5명 중 1명이 휴가야. 백로그에서 이번 스프린트에 넣을 것을 골라 줘"
+    ],
+    "repoStars": 38671
   },
   {
     "id": "anthropics-knowledge-work-plugins--product-management-skills-roadmap-update",
@@ -831,7 +993,12 @@ export const CATALOG: Skill[] = [
     "howTo": [
       "`/roadmap-update <변경 내용>` 형식으로 호출합니다.",
       "프로젝트 트래커가 연결되어 있으면 현재 항목을 가져와 반영합니다. Now/Next/Later, 분기 테마, OKR 연계 형식 중에서 고를 수 있습니다."
-    ]
+    ],
+    "examples": [
+      "`/roadmap-update 결제 개편을 2분기로 미루고 검색 개선을 앞당겨 줘`",
+      "`/roadmap-update Now/Next/Later 형식으로 로드맵을 새로 만들어 줘`"
+    ],
+    "repoStars": 38671
   },
   {
     "id": "mattpocock-skills--skills-engineering-to-tickets",
@@ -856,7 +1023,13 @@ export const CATALOG: Skill[] = [
       "자동으로 실행되지 않는 스킬입니다. `/to-tickets` 명령으로 직접 호출합니다.",
       "기능을 얇게 끝까지 관통하는 단위로 나누고, 각 티켓에 만들 내용, 인수 조건, 선행 티켓을 적어 트래커에 올립니다."
     ],
-    "installs": 954098
+    "installs": 954098,
+    "examples": [
+      "명세를 작성한 뒤 `/to-tickets`로 구현 티켓 나누기",
+      "`/to-tickets` 이 계획을 선후 관계가 보이게 티켓으로 만들어 줘"
+    ],
+    "weeklyInstalls": 33358,
+    "repoStars": 358242
   },
   {
     "id": "mattpocock-skills--skills-engineering-triage",
@@ -881,7 +1054,13 @@ export const CATALOG: Skill[] = [
       "자동으로 실행되지 않는 스킬입니다. `/triage` 명령으로 직접 호출합니다.",
       "인자 없이 부르면 확인이 필요한 항목을 보여 주고, `#42`처럼 번호를 주면 그 이슈나 PR을 분류합니다."
     ],
-    "installs": 1209311
+    "installs": 1209311,
+    "examples": [
+      "`/triage`로 확인이 필요한 이슈 목록 보기",
+      "`/triage #42`로 특정 이슈를 분류하고 작업 요약 작성"
+    ],
+    "weeklyInstalls": 30497,
+    "repoStars": 358242
   },
   {
     "id": "mattpocock-skills--skills-engineering-wayfinder",
@@ -906,7 +1085,13 @@ export const CATALOG: Skill[] = [
       "자동으로 실행되지 않는 스킬입니다. `/wayfinder` 명령으로 직접 호출합니다.",
       "바로 구현하지 않습니다. 목적지와 결정 티켓을 담은 지도를 이슈 트래커에 만들고, 티켓을 하나씩 해결해 가며 경로를 정합니다."
     ],
-    "installs": 949389
+    "installs": 949389,
+    "examples": [
+      "`/wayfinder` 모놀리스를 서비스 세 개로 나누려고 해",
+      "`/wayfinder` 인증 방식을 세션에서 토큰으로 옮기는 작업을 계획하자"
+    ],
+    "weeklyInstalls": 34461,
+    "repoStars": 358242
   },
   {
     "id": "mattpocock-skills--skills-engineering-retro",
@@ -930,7 +1115,13 @@ export const CATALOG: Skill[] = [
       "자동으로 실행되지 않는 스킬입니다. `/retro` 명령으로 직접 호출합니다.",
       "지정한 세션의 기록을 읽고 CLAUDE.md 같은 지침 파일에 반영할 개선안을 제안합니다."
     ],
-    "installs": 494497
+    "installs": 494497,
+    "examples": [
+      "`/retro` 방금 세션에서 반복된 실수를 찾아 CLAUDE.md 개선안을 제안해 줘",
+      "`/retro` 어제 리뷰 세션 기록을 기준으로 회고해 줘"
+    ],
+    "weeklyInstalls": 29914,
+    "repoStars": 358242
   },
   {
     "id": "mattpocock-skills--skills-productivity-handoff",
@@ -955,7 +1146,13 @@ export const CATALOG: Skill[] = [
       "`/handoff <다음 세션에서 할 일>` 형식으로 직접 호출합니다. 자동으로 실행되지 않습니다.",
       "현재 대화를 요약한 인수인계 문서를 OS 임시 폴더에 저장합니다. 문서에는 작성 시각이 들어가며, 다음 세션은 상태를 다시 확인하도록 안내받습니다."
     ],
-    "installs": 1289237
+    "installs": 1289237,
+    "examples": [
+      "`/handoff 남은 테스트 작성과 PR 생성`",
+      "`/handoff 내일 이어서 할 결제 연동 작업`"
+    ],
+    "weeklyInstalls": 35344,
+    "repoStars": 358242
   },
   {
     "id": "mattpocock-skills--skills-engineering-pr",
@@ -976,10 +1173,15 @@ export const CATALOG: Skill[] = [
       "리뷰어가 변경 내용과 위험을 빠르게 파악하게 하고 싶을 때"
     ],
     "howTo": [
-      "예시 요청: \"이 변경으로 PR 본문을 작성해 줘\"",
       "요약, 근거, 병합 위험 세 부분으로 씁니다. 요약은 의사코드나 호출 트리처럼 핵심이 가장 잘 보이는 형태를 고릅니다."
     ],
-    "installs": 378286
+    "installs": 378286,
+    "examples": [
+      "\"이 변경으로 PR 본문을 작성해 줘\"",
+      "\"리뷰어가 병합 위험을 바로 알 수 있게 PR 설명을 써 줘\""
+    ],
+    "weeklyInstalls": 28973,
+    "repoStars": 358242
   },
   {
     "id": "anthropics-skills--skills-internal-comms",
@@ -1001,10 +1203,15 @@ export const CATALOG: Skill[] = [
       "장애 보고나 FAQ 답변을 회사 형식에 맞출 때"
     ],
     "howTo": [
-      "예시 요청: \"이번 주 진행 상황을 3P(진척·계획·문제) 형식으로 정리해 줘\"",
       "글의 종류를 먼저 판단하고, 그 종류에 맞는 작성 지침 파일을 불러와 따릅니다."
     ],
-    "installs": 98660
+    "installs": 98660,
+    "examples": [
+      "\"이번 주 진행 상황을 3P(진척·계획·문제) 형식으로 정리해 줘\"",
+      "\"어제 결제 장애 내용을 사내 장애 보고 형식으로 써 줘\""
+    ],
+    "weeklyInstalls": 2225,
+    "repoStars": 212633
   },
   {
     "id": "anthropics-knowledge-work-plugins--partner-built-slack-skills-slack-messaging",
@@ -1026,9 +1233,13 @@ export const CATALOG: Skill[] = [
       "Slack 고유 문법(mrkdwn) 때문에 서식이 깨지는 것을 막을 때"
     ],
     "howTo": [
-      "예시 요청: \"이 내용을 팀 채널에 올릴 Slack 메시지로 써 줘\"",
       "Slack 커넥터로 메시지를 보내거나 초안을 만들 때 자동으로 적용됩니다. 스레드와 채널 사용 구분, 말투도 안내합니다."
-    ]
+    ],
+    "examples": [
+      "\"이 내용을 팀 채널에 올릴 Slack 메시지로 써 줘\"",
+      "\"배포 완료 공지를 Slack 서식에 맞게 다듬어 줘\""
+    ],
+    "repoStars": 38671
   },
   {
     "id": "anthropics-skills--skills-slack-gif-creator",
@@ -1049,15 +1260,20 @@ export const CATALOG: Skill[] = [
       "Slack 이모지나 메시지에 쓸 움직이는 GIF를 만들 때"
     ],
     "howTo": [
-      "예시 요청: \"박수 치는 고양이 Slack 이모지 GIF를 만들어 줘\"",
       "Slack 규격에 맞춥니다. 이모지는 128x128에 3초 이내, 메시지용은 480x480이 기준입니다. 직접 올린 이미지를 재료로 쓸 수도 있습니다."
     ],
-    "installs": 92916
+    "installs": 92916,
+    "examples": [
+      "\"박수 치는 고양이 Slack 이모지 GIF를 만들어 줘\"",
+      "\"이 로고 이미지를 빙글빙글 도는 Slack 이모지로 만들어 줘\""
+    ],
+    "weeklyInstalls": 1804,
+    "repoStars": 212633
   },
   {
     "id": "facebook-astryx--plugins-astryx-skills-astryx",
     "name": "astryx",
-    "repo": "facebook/astryx",
+    "repo": "meta/astryx",
     "branch": "main",
     "path": "plugins/astryx/skills/astryx",
     "category": "개발",
@@ -1075,9 +1291,13 @@ export const CATALOG: Skill[] = [
       "@astryxdesign 패키지를 쓰는 프로젝트에서 컴포넌트, 레이아웃, 테마를 고를 때"
     ],
     "howTo": [
-      "예시 요청: \"Astryx 컴포넌트로 설정 화면을 만들어 줘\"",
       "컴퓨터에 `astryx` 명령이 설치되어 있어야 합니다. Claude가 이 명령으로 디자인 시스템 정보를 읽어 옵니다."
-    ]
+    ],
+    "examples": [
+      "\"Astryx 컴포넌트로 설정 화면을 만들어 줘\"",
+      "\"이 폼에 맞는 Astryx 입력 컴포넌트를 골라서 적용해 줘\""
+    ],
+    "repoStars": 37968
   },
   {
     "id": "nutlope-hallmark--skills-hallmark",
@@ -1104,7 +1324,14 @@ export const CATALOG: Skill[] = [
       "기존 화면: `/hallmark redesign <경로>`로 다시 디자인하고, `/hallmark audit <경로>`로 점검합니다.",
       "기존 디자인에는 Hallmark를 직접 지정했을 때만 적용됩니다."
     ],
-    "installs": 175298
+    "installs": 175298,
+    "examples": [
+      "`/hallmark` 수제 맥주 양조장 소개 페이지",
+      "`/hallmark redesign src/app/page.tsx`",
+      "`/hallmark audit src/components/Pricing.tsx`"
+    ],
+    "weeklyInstalls": 14378,
+    "repoStars": 73006
   },
   {
     "id": "21st-dev-magic-mcp--skills-21st-cli-use",
@@ -1127,9 +1354,13 @@ export const CATALOG: Skill[] = [
       "특정 컴포넌트의 코드만 받아 보고 싶을 때"
     ],
     "howTo": [
-      "예시 요청: \"21st에서 가격표 섹션을 찾아서 설치해 줘\"",
       "21st MCP가 연결되어 있으면 그 도구를 쓰고, 없으면 `npx -y @21st-dev/cli` 명령으로 실행합니다. CLI는 처음 한 번 로그인이 필요합니다."
-    ]
+    ],
+    "examples": [
+      "\"21st에서 가격표 섹션을 찾아서 설치해 줘\"",
+      "\"21st에서 다크 테마를 찾아 CSS를 가져와 줘\""
+    ],
+    "repoStars": 7267
   },
   {
     "id": "21st-dev-magic-mcp--skills-21st-ui-build",
@@ -1151,9 +1382,13 @@ export const CATALOG: Skill[] = [
       "프로젝트의 기존 디자인에 맞춰 화면을 다듬거나 반응형으로 고칠 때"
     ],
     "howTo": [
-      "예시 요청: \"21st를 참고해서 이 랜딩 페이지의 히어로 섹션을 구현해 줘\"",
       "프로젝트의 기존 컴포넌트와 디자인 토큰을 먼저 읽고, 21st의 참고 사례를 바탕으로 만듭니다. 방향을 여러 개 보고 싶으면 `21st-ui-explore`를 먼저 씁니다."
-    ]
+    ],
+    "examples": [
+      "\"21st를 참고해서 이 랜딩 페이지의 히어로 섹션을 구현해 줘\"",
+      "\"요금제 페이지를 우리 프로젝트 컴포넌트에 맞춰 반응형으로 다시 만들어 줘\""
+    ],
+    "repoStars": 7267
   },
   {
     "id": "lucasmarkes-hairline--skills-hairline-create",
@@ -1178,7 +1413,12 @@ export const CATALOG: Skill[] = [
     "howTo": [
       "`/hairline-create <아이디어>` 형식으로 호출합니다. 예: `/hairline-create 책이 쌓인 책상`",
       "설치할 것 없이 단독으로 동작하는 HTML 파일 하나를 받습니다. 결과를 보고 수정 요청을 이어갈 수 있습니다."
-    ]
+    ],
+    "examples": [
+      "`/hairline-create 책이 쌓인 책상`",
+      "`/hairline-create 화물이 실린 컨테이너선`"
+    ],
+    "repoStars": 5429
   },
   {
     "id": "lucasmarkes-hairline--skills-hairline-adopt",
@@ -1201,7 +1441,12 @@ export const CATALOG: Skill[] = [
     "howTo": [
       "`/hairline-adopt <파일.svg> [포인터에 반응하는 방식]` 형식으로 호출합니다.",
       "SVG를 그대로 움직이거나 따라 그리지 않습니다. 그림의 대상을 읽어 입체 도형으로 새로 만듭니다."
-    ]
+    ],
+    "examples": [
+      "`/hairline-adopt logo.svg 포인터를 따라 기울어지게`",
+      "`/hairline-adopt icon-rocket.svg`"
+    ],
+    "repoStars": 5429
   },
   {
     "id": "heydamir-unslop--skills-unslop",
@@ -1224,9 +1469,13 @@ export const CATALOG: Skill[] = [
       "간격, 색, 아이콘, 문구가 제각각인 화면을 일관되게 정리할 때"
     ],
     "howTo": [
-      "예시 요청: \"이 대시보드 화면을 unslop 해 줘\"",
       "제품에서 방향을 먼저 정한 뒤 간격, 색, 아이콘, 문구, 글꼴, 레이아웃, 세부 요소, 시각물, 모션 순서로 9단계를 차례로 적용합니다."
-    ]
+    ],
+    "examples": [
+      "\"이 대시보드 화면을 unslop 해 줘\"",
+      "\"랜딩 페이지가 AI로 만든 티가 나. 간격과 색부터 정리해 줘\""
+    ],
+    "repoStars": 34185
   },
   {
     "id": "magicuidesign-magicui--skills-magic-ui",
@@ -1249,9 +1498,13 @@ export const CATALOG: Skill[] = [
       "히어로, 후기, CTA 같은 섹션에 Magic UI 효과를 넣을 때"
     ],
     "howTo": [
-      "예시 요청: \"히어로 섹션에 Magic UI의 marquee 컴포넌트를 넣어 줘\"",
       "shadcn 레지스트리의 `@magicui/*` 항목으로 설치합니다. 원하는 컴포넌트의 문서 주소를 함께 주면 더 정확합니다."
-    ]
+    ],
+    "examples": [
+      "\"히어로 섹션에 Magic UI의 marquee 컴포넌트를 넣어 줘\"",
+      "\"후기 섹션을 Magic UI로 움직이는 형태로 바꿔 줘\""
+    ],
+    "repoStars": 24591
   },
   {
     "id": "educlopez-smoothui--apps-docs-registry-assets",
@@ -1274,9 +1527,13 @@ export const CATALOG: Skill[] = [
       "히어로, 가격표, FAQ 같은 페이지 블록이나 테마를 통째로 가져올 때"
     ],
     "howTo": [
-      "예시 요청: \"SmoothUI의 가격표 블록을 이 프로젝트에 설치해 줘\"",
       "shadcn 호환 레지스트리로 설치합니다. React 19, Tailwind CSS v4, Motion을 쓰는 프로젝트에 맞춰져 있습니다."
-    ]
+    ],
+    "examples": [
+      "\"SmoothUI의 가격표 블록을 이 프로젝트에 설치해 줘\"",
+      "\"SmoothUI의 애니메이션 버튼을 추가하고 우리 테마 색에 맞춰 줘\""
+    ],
+    "repoStars": 1192
   },
   {
     "id": "moh4696-cinematic-skill--skills-cinematic-film",
@@ -1299,9 +1556,13 @@ export const CATALOG: Skill[] = [
       "제품 출시 영상, 브랜드 이야기, 인물·역사 영상을 얼굴 촬영 없이 만들 때"
     ],
     "howTo": [
-      "예시 요청: \"라이트 형제에 대한 90초 다큐멘터리를 만들어 줘\"",
       "대본, 장면 표, 이미지, 음성 순서로 진행하며 4번의 확인 단계에서 승인을 받습니다. 장면 표를 승인할 때 사실 관계도 함께 확인합니다.",
       "Python, skia-python, ffmpeg가 필요합니다. `scripts/check_setup.py`가 빠진 항목을 알려 줍니다."
-    ]
+    ],
+    "examples": [
+      "\"라이트 형제에 대한 90초 다큐멘터리를 만들어 줘\"",
+      "\"우리 제품 출시를 소개하는 60초 영상을 만들어 줘\""
+    ],
+    "repoStars": 2331
   }
 ];

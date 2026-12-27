@@ -2,7 +2,7 @@ import { useEffect, useState, type CSSProperties } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ReviewForm } from '../components/ReviewForm';
 import { Stars } from '../components/Stars';
-import { CATEGORY_COLOR, formatInstalls, getSkill, githubUrl, installCommand, isOfficial } from '../data/skills';
+import { CATEGORY_COLOR, formatCount, getSkill, githubUrl, installCommand, isOfficial } from '../data/skills';
 import { removeReview, statsOf, useReviews } from '../lib/reviews';
 
 const dateFormat = new Intl.DateTimeFormat('ko-KR', { dateStyle: 'medium' });
@@ -107,6 +107,15 @@ export function DetailPage() {
           </section>
 
           <section>
+            <h2>활용 예시</h2>
+            <ul className="examples">
+              {skill.examples.map((item) => (
+                <li key={item}>{withCode(item)}</li>
+              ))}
+            </ul>
+          </section>
+
+          <section>
             <h2>이렇게 씁니다</h2>
             <ul className="points">
               {skill.howTo.map((item) => (
@@ -165,17 +174,29 @@ export function DetailPage() {
           <a className="button is-primary" href={githubUrl(skill)} target="_blank" rel="noreferrer">
             GitHub에서 보기
           </a>
+          <h2 className="side-heading">인기도</h2>
+          <dl className="facts is-popularity">
+            <div>
+              <dt>누적 설치</dt>
+              <dd>{skill.installs !== undefined ? formatCount(skill.installs) : '집계 없음'}</dd>
+            </div>
+            <div>
+              <dt>최근 1주 설치</dt>
+              <dd>{skill.weeklyInstalls !== undefined ? skill.weeklyInstalls.toLocaleString('ko-KR') : '집계 없음'}</dd>
+            </div>
+            <div>
+              <dt>저장소 GitHub 별</dt>
+              <dd>{formatCount(skill.repoStars)}</dd>
+            </div>
+          </dl>
+          <p className="side-note">
+            설치 수는 skills.sh 기준이며 플러그인으로 설치한 경우는 포함되지 않습니다. 별 수는 저장소 전체의 수치입니다. 2026-12-27 기준.
+          </p>
           <dl className="facts">
             <div>
               <dt>저장소</dt>
               <dd>{skill.repo}</dd>
             </div>
-            {skill.installs !== undefined && (
-              <div>
-                <dt>설치 수 (skills.sh)</dt>
-                <dd>{formatInstalls(skill.installs)}</dd>
-              </div>
-            )}
             <div>
               <dt>출처</dt>
               <dd>{isOfficial(skill) ? 'Anthropic 공식' : '커뮤니티'}</dd>

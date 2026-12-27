@@ -55,7 +55,7 @@ npm run preview  # 빌드 결과 확인
 
 ## 스킬 추가
 
-`src/data/catalog.ts`의 배열에 항목을 추가합니다. `repo`, `branch`, `path`로 GitHub 링크와 설치 명령이 만들어집니다. `useCases`(어디에 쓰나)와 `howTo`(이렇게 씁니다)는 상세 화면에 목록으로 표시되고, 백틱으로 감싼 부분은 코드로 보입니다. 카테고리와 주제는 `src/data/skills.ts`의 `TOPICS`에 정의된 값을 씁니다.
+`src/data/catalog.ts`의 배열에 항목을 추가합니다. `repo`, `branch`, `path`로 GitHub 링크와 설치 명령이 만들어집니다. 상세 화면에는 `description`(설명), `useCases`(어디에 쓰나), `examples`(활용 예시), `howTo`(이렇게 씁니다)가 순서대로 표시되고, 백틱으로 감싼 부분은 코드로 보입니다. 인기도는 `installs`·`weeklyInstalls`(skills.sh 설치 수)와 `repoStars`(저장소 GitHub 별 수)로 표시합니다. 카테고리와 주제는 `src/data/skills.ts`의 `TOPICS`에 정의된 값을 씁니다.
 
 ## 리뷰 저장 방식
 
