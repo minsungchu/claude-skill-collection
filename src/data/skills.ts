@@ -1,6 +1,6 @@
 import { CATALOG } from './catalog';
 
-export type Category = '개발' | '코드 분석' | '작업 정리·공유';
+export type Category = '개발' | '코드 분석' | '작업 정리·공유' | '콘텐츠 제작';
 
 export interface Skill {
   /** URL에 쓰는 고유 값. `<owner>-<repo>--<path>` 형식 */
@@ -19,19 +19,26 @@ export interface Skill {
   tags: string[];
   /** 카드에 보이는 한 줄 설명 */
   summary: string;
-  /** 상세 화면 설명: 무엇을 하고 언제 쓰는지 */
+  /** 상세 화면 설명: 무엇을 하는 스킬인지 */
   description: string;
+  /** 어디에 쓰나: 이 스킬이 맞는 상황 */
+  useCases: string[];
+  /** 이렇게 씁니다: 호출 방법, 예시 요청, 준비물. `코드`는 백틱으로 표시 */
+  howTo: string[];
+  /** skills.sh 누적 설치 수. 집계에 없는 스킬은 비워 둡니다. */
+  installs?: number;
   /** 이 모음에 추가한 날짜 (YYYY-MM-DD) */
   addedAt: string;
 }
 
-export const CATEGORIES: Category[] = ['개발', '코드 분석', '작업 정리·공유'];
+export const CATEGORIES: Category[] = ['개발', '코드 분석', '작업 정리·공유', '콘텐츠 제작'];
 
 /** 카테고리별 주제. 필터에 이 순서로 표시합니다. */
 export const TOPICS: Record<Category, string[]> = {
   개발: ['기획', '디자인', '구현', '아키텍처', '리뷰', '배포'],
   '코드 분석': ['아키텍처 분석', '코드 스타일 분석', '리뷰'],
   '작업 정리·공유': ['일정관리', '작업관리', '리포팅', '메신저'],
+  '콘텐츠 제작': ['영상'],
 };
 
 /** 카테고리별 표시 색. 카드 왼쪽 선과 점에 사용합니다. */
@@ -39,6 +46,7 @@ export const CATEGORY_COLOR: Record<Category, string> = {
   개발: '#7fb2e5',
   '코드 분석': '#e6a96b',
   '작업 정리·공유': '#86cda4',
+  '콘텐츠 제작': '#d49ad6',
 };
 
 /** Anthropic이 운영하는 저장소. 출처 표시에 사용합니다. */
@@ -66,6 +74,15 @@ export function getSkill(id: string): Skill | undefined {
 
 export function githubUrl(skill: Skill): string {
   return `https://github.com/${skill.repo}/tree/${skill.branch}/${skill.path}`;
+}
+
+/** 설치 수를 '139만', '9.3만'처럼 줄여 표시합니다. */
+export function formatInstalls(count: number): string {
+  if (count >= 10000) {
+    const man = count / 10000;
+    return `${man >= 100 ? Math.round(man) : man.toFixed(1).replace(/\.0$/, '')}만`;
+  }
+  return count.toLocaleString('ko-KR');
 }
 
 export function installCommand(skill: Skill): string {

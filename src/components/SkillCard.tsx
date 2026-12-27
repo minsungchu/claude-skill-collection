@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
-import { CATEGORY_COLOR, type Skill } from '../data/skills';
+import { CATEGORY_COLOR, formatInstalls, type Skill } from '../data/skills';
 import type { ReviewStats } from '../lib/reviews';
 
 interface SkillCardProps {
@@ -14,7 +14,12 @@ export function SkillCard({ skill, stats }: SkillCardProps) {
   return (
     <li className="card" style={style}>
       <Link to={`/skill/${skill.id}`} className="card-link">
-        <p className="card-repo">{skill.repo}</p>
+        <p className="card-repo">
+          <span>{skill.repo}</span>
+          {skill.installs !== undefined && (
+            <span className="card-installs">설치 {formatInstalls(skill.installs)}</span>
+          )}
+        </p>
         <h2 className="card-name">{skill.name}</h2>
         <p className="card-summary">{skill.summary}</p>
         <div className="card-foot">

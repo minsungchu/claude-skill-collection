@@ -2,10 +2,15 @@ import { useEffect, useState, type CSSProperties } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ReviewForm } from '../components/ReviewForm';
 import { Stars } from '../components/Stars';
-import { CATEGORY_COLOR, getSkill, githubUrl, installCommand, isOfficial } from '../data/skills';
+import { CATEGORY_COLOR, formatInstalls, getSkill, githubUrl, installCommand, isOfficial } from '../data/skills';
 import { removeReview, statsOf, useReviews } from '../lib/reviews';
 
 const dateFormat = new Intl.DateTimeFormat('ko-KR', { dateStyle: 'medium' });
+
+/** `백틱`으로 감싼 부분을 코드로 표시합니다. */
+function withCode(text: string) {
+  return text.split('`').map((part, index) => (index % 2 === 1 ? <code key={index}>{part}</code> : part));
+}
 
 export function DetailPage() {
   const { id = '' } = useParams();
@@ -84,12 +89,33 @@ export function DetailPage() {
         <div className="detail-main">
           <section>
             <h2>설명</h2>
-            <p className="prose">{skill.description}</p>
+            <p className="prose">{withCode(skill.description)}</p>
             <ul className="tags" aria-label="태그">
               {skill.tags.map((tag) => (
                 <li key={tag}>{tag}</li>
               ))}
             </ul>
+          </section>
+
+          <section>
+            <h2>어디에 쓰나</h2>
+            <ul className="points">
+              {skill.useCases.map((item) => (
+                <li key={item}>{withCode(item)}</li>
+              ))}
+            </ul>
+          </section>
+
+          <section>
+            <h2>이렇게 씁니다</h2>
+            <ul className="points">
+              {skill.howTo.map((item) => (
+                <li key={item}>{withCode(item)}</li>
+              ))}
+            </ul>
+            <p className="notice">
+              설치한 스킬은 요청 내용이 맞으면 Claude Code가 알아서 적용합니다. <code>/스킬이름</code>으로 직접 부를 수도 있습니다.
+            </p>
           </section>
 
           <section id="reviews" className="reviews">
@@ -144,6 +170,12 @@ export function DetailPage() {
               <dt>저장소</dt>
               <dd>{skill.repo}</dd>
             </div>
+            {skill.installs !== undefined && (
+              <div>
+                <dt>설치 수 (skills.sh)</dt>
+                <dd>{formatInstalls(skill.installs)}</dd>
+              </div>
+            )}
             <div>
               <dt>출처</dt>
               <dd>{isOfficial(skill) ? 'Anthropic 공식' : '커뮤니티'}</dd>

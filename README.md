@@ -34,26 +34,28 @@ npm run preview  # 빌드 결과 확인
 
 ## 스킬 목록
 
-`src/data/catalog.ts`에 스킬 113개가 들어 있습니다. 아래 저장소를 내려받아 각 SKILL.md의 이름과 경로를 확인했고, 설명은 SKILL.md의 description을 한국어로 요약했습니다.
+`src/data/catalog.ts`에 스킬 52개가 들어 있습니다. 각 저장소를 내려받아 SKILL.md의 이름과 경로를 확인했고, 설명과 활용법은 SKILL.md 원문을 읽고 한국어로 작성했습니다.
 
-| 저장소 | 구분 |
-| --- | --- |
-| `anthropics/claude-plugins-official` | Anthropic 공식 플러그인 마켓플레이스 |
-| `anthropics/knowledge-work-plugins` | Anthropic 공식 |
-| `anthropics/skills` | Anthropic 공식 |
-| `obra/superpowers`, `mattpocock/skills`, `vercel-labs/agent-skills`, `trailofbits/skills`, `wshobson/agents`, `ComposioHQ/awesome-claude-skills`, `facebook/astryx`, `Nutlope/hallmark`, `21st-dev/magic-mcp`, `lucasmarkes/hairline`, `heydamir/unslop`, `magicuidesign/magicui`, `educlopez/smoothui` | 커뮤니티 |
-
-분류는 카테고리 3개와 그 안의 주제로 나눕니다.
+분류는 카테고리와 그 안의 주제로 나눕니다.
 
 - 개발: 기획, 디자인, 구현, 아키텍처, 리뷰, 배포
 - 코드 분석: 아키텍처 분석, 코드 스타일 분석, 리뷰
 - 작업 정리·공유: 일정관리, 작업관리, 리포팅, 메신저
+- 콘텐츠 제작: 영상
+
+### 남기는 기준 (2026-12-27 정리)
+
+113개에서 52개로 줄였습니다. 남긴 기준은 세 가지입니다.
+
+1. skills.sh 누적 설치 수 상위 600위 안에 있는 스킬 (36개). 카드와 상세 화면에 설치 수를 표시합니다.
+2. 직접 지정해 추가한 스킬 (9개). 유튜브 영상에서 소개된 디자인·영상 스킬입니다.
+3. 위 기준으로 비게 되는 주제를 채우는 Anthropic 공식 스킬 (7개). 플러그인 마켓플레이스로 배포되는 스킬은 skills.sh 집계에 잡히지 않아 설치 수가 없습니다.
 
 이 사이트는 스킬의 안전성을 검증하지 않습니다. 설치 전에 원문을 확인해야 합니다.
 
 ## 스킬 추가
 
-`src/data/catalog.ts`의 배열에 항목을 추가합니다. `repo`, `branch`, `path`로 GitHub 링크와 설치 명령이 만들어집니다. 카테고리와 주제는 `src/data/skills.ts`의 `TOPICS`에 정의된 값을 씁니다.
+`src/data/catalog.ts`의 배열에 항목을 추가합니다. `repo`, `branch`, `path`로 GitHub 링크와 설치 명령이 만들어집니다. `useCases`(어디에 쓰나)와 `howTo`(이렇게 씁니다)는 상세 화면에 목록으로 표시되고, 백틱으로 감싼 부분은 코드로 보입니다. 카테고리와 주제는 `src/data/skills.ts`의 `TOPICS`에 정의된 값을 씁니다.
 
 ## 리뷰 저장 방식
 

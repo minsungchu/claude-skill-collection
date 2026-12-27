@@ -1,9 +1,10 @@
 import { isOfficial, topicKey, type Category, type Skill } from '../data/skills';
 import { statsOf, type Review } from './reviews';
 
-export type SortKey = 'name' | 'rating' | 'reviews' | 'recent';
+export type SortKey = 'installs' | 'name' | 'rating' | 'reviews' | 'recent';
 
 export const SORT_OPTIONS: { value: SortKey; label: string }[] = [
+  { value: 'installs', label: '설치 많은순' },
   { value: 'name', label: '이름순' },
   { value: 'rating', label: '평점 높은순' },
   { value: 'reviews', label: '리뷰 많은순' },
@@ -29,7 +30,7 @@ export const EMPTY_QUERY: Query = {
   topics: [],
   publishers: [],
   repos: [],
-  sort: 'name',
+  sort: 'installs',
 };
 
 export function isFiltered(query: Query): boolean {
@@ -82,6 +83,8 @@ export function applyQuery(skills: Skill[], query: Query, reviews: Record<string
 
   return [...filtered].sort((a, b) => {
     switch (query.sort) {
+      case 'installs':
+        return (b.installs ?? 0) - (a.installs ?? 0) || byName(a, b);
       case 'rating':
         return stats(b).average - stats(a).average || stats(b).count - stats(a).count || byName(a, b);
       case 'reviews':
