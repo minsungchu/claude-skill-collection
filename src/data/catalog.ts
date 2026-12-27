@@ -1801,5 +1801,39 @@ export const CATALOG: Skill[] = [
     "summary": "AI가 만든 티가 나는 UI를 고유한 성격을 가진 디자인으로 고칩니다.",
     "description": "제품 자체에서 방향을 찾은 뒤 간격, 색, 아이콘, 문구, 글꼴, 레이아웃, 세부 요소, 시각물, 모션 순서로 9단계에 걸쳐 수정합니다. 화면이 AI로 생성한 것처럼 보이지 않게 다듬거나 다시 디자인할 때 사용합니다.",
     "addedAt": "2026-12-23"
+  },
+  {
+    "id": "magicuidesign-magicui--skills-magic-ui",
+    "name": "magic-ui",
+    "repo": "magicuidesign/magicui",
+    "branch": "main",
+    "path": "skills/magic-ui",
+    "category": "개발",
+    "topic": "디자인",
+    "tags": [
+      "Magic UI",
+      "UI 컴포넌트",
+      "애니메이션"
+    ],
+    "summary": "React·Next.js 프로젝트에 Magic UI 컴포넌트를 추가하고 수정합니다.",
+    "description": "Magic UI 컴포넌트를 추가하거나 고치거나 문제를 해결할 때 사용합니다. 컴포넌트 선택, shadcn 레지스트리(@magicui/*) 설치, 통합 방식, 접근성과 유지보수 점검을 다룹니다.",
+    "addedAt": "2026-12-27"
+  },
+  {
+    "id": "educlopez-smoothui--apps-docs-registry-assets",
+    "name": "smoothui",
+    "repo": "educlopez/smoothui",
+    "branch": "main",
+    "path": "apps/docs/registry-assets",
+    "category": "개발",
+    "topic": "디자인",
+    "tags": [
+      "SmoothUI",
+      "UI 컴포넌트",
+      "애니메이션"
+    ],
+    "summary": "애니메이션이 들어간 React 컴포넌트 모음 SmoothUI를 설치하고 사용합니다.",
+    "description": "SmoothUI는 Tailwind CSS v4와 Motion으로 만든 React 컴포넌트와 페이지 블록을 shadcn 호환 레지스트리로 제공합니다. 애니메이션 컴포넌트, 페이지 블록, SmoothUI 테마를 프로젝트에 추가할 때 사용합니다.",
+    "addedAt": "2026-12-27"
   }
 ];
