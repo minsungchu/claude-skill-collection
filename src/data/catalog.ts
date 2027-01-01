@@ -1564,5 +1564,3247 @@ export const CATALOG: Skill[] = [
       "\"우리 제품 출시를 소개하는 60초 영상을 만들어 줘\""
     ],
     "repoStars": 2331
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-core",
+    "name": "blender-core",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-core",
+    "category": "블렌더",
+    "topic": "기본·스크립트",
+    "tags": [
+      "Blender",
+      "기본·스크립트"
+    ],
+    "summary": "Blender 5.2·5.3에서 bpy 코드를 MCP나 명령줄로 실행하는 기본 스킬입니다.",
+    "description": ".blend 파일을 살펴보고, 쓸 도구를 찾고, API 오류를 해결합니다. 블록아웃부터 게임용 캐릭터나 완성 샷까지 전체 작업을 계획할 때도 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "Blender 작업을 Claude에게 처음 맡길 때 가장 먼저 설치하는 스킬",
+      "bpy 스크립트가 버전 차이로 오류를 낼 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 .blend 파일에 무엇이 들어 있는지 살펴봐 줘\"",
+      "\"이 bpy 스크립트가 5.3에서 오류가 나. 고쳐 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-addon-development",
+    "name": "blender-addon-development",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-addon-development",
+    "category": "블렌더",
+    "topic": "기본·스크립트",
+    "tags": [
+      "Blender",
+      "기본·스크립트"
+    ],
+    "summary": "Blender 애드온과 확장을 작성하고 디버깅합니다.",
+    "description": "오퍼레이터, 패널, bpy.props, 환경 설정, 모달 도구가 들어간 애드온을 만듭니다. 등록 오류, 매니페스트 검증, 패키지 빌드, 리로드 테스트에 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "자주 하는 작업을 버튼 하나로 만드는 애드온을 만들 때",
+      "애드온이 등록되지 않거나 설치가 실패할 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"선택한 오브젝트 이름을 일괄 변경하는 애드온을 만들어 줘\"",
+      "\"이 애드온이 register 단계에서 오류가 나. 원인을 찾아 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-scene-setup",
+    "name": "blender-scene-setup",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-scene-setup",
+    "category": "블렌더",
+    "topic": "기본·스크립트",
+    "tags": [
+      "Blender",
+      "기본·스크립트"
+    ],
+    "summary": "단위, 이름 규칙, 원점, 컬렉션 기준으로 씬을 정리합니다.",
+    "description": "트랜스폼과 누락 파일을 점검하고, 라이브러리를 추가·연결하며, 오버라이드와 에셋 라이브러리 카탈로그를 관리합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "여러 사람이 만든 씬을 규칙에 맞게 정리할 때",
+      "연결된 파일이 깨졌는지 확인할 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 씬의 단위와 이름 규칙을 점검해 줘\"",
+      "\"누락된 텍스처와 링크 파일을 찾아 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-pipeline-automation",
+    "name": "blender-pipeline-automation",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-pipeline-automation",
+    "category": "블렌더",
+    "topic": "기본·스크립트",
+    "tags": [
+      "Blender",
+      "기본·스크립트"
+    ],
+    "summary": "폴더의 FBX, GLB, OBJ, USD, .blend 파일을 일괄 변환합니다.",
+    "description": "화면 없는 Blender로 파일 묶음을 처리합니다. 라이브러리 목록을 만들고, 여러 파일에 같은 작업을 돌리고, CLI·CI 자동화 문제를 진단합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "에셋 수백 개를 한 번에 변환할 때",
+      "빌드 서버에서 Blender 작업을 자동화할 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 폴더의 FBX를 전부 GLB로 변환해 줘\"",
+      "\"에셋 폴더의 파일 목록과 폴리곤 수를 표로 만들어 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-hardsurface-modeling",
+    "name": "blender-hardsurface-modeling",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-hardsurface-modeling",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "소품, 가구, 차량, 기계 부품 같은 하드서피스 모델을 만듭니다.",
+    "description": "베벨, 불리언, 서브디비전, 가중 노멀 조합을 고르고 실루엣을 다듬으며, 찌그러짐이나 셰이딩 이음새를 해결합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "딱딱한 표면의 물체를 모델링할 때",
+      "베벨 후 셰이딩이 얼룩질 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"모서리가 둥근 금속 공구함을 모델링해 줘\"",
+      "\"불리언 후 생긴 셰이딩 얼룩을 고쳐 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-sculpting",
+    "name": "blender-sculpting",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-sculpting",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "유기적인 형태와 크리처를 스컬프팅합니다.",
+    "description": "멀티레스 디테일, 복셀 리메시, 다인토포, 마스크, 페이스 세트를 다룹니다. 리토폴로지나 하이→로우 베이킹 전 단계에 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "캐릭터나 생물의 형태를 조각하듯 만들 때",
+      "세밀한 표면 디테일을 넣을 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 구체에서 시작해 용의 머리 형태를 잡아 줘\"",
+      "\"복셀 리메시로 표면을 고르게 정리해 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-retopology-uv",
+    "name": "blender-retopology-uv",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-retopology-uv",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "스컬프트나 스캔을 리토폴로지하고 UV를 펼칩니다.",
+    "description": "UV 아일랜드를 배치하고 텍셀 밀도를 맞추며 라이트맵을 준비합니다. 수동 엣지 흐름, Quadriflow, Decimate 중 맞는 방법을 고릅니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "폴리곤이 너무 많은 모델을 쓸 수 있게 줄일 때",
+      "텍스처 작업 전에 UV를 펼칠 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 스캔 모델을 2만 폴리곤으로 리토폴로지해 줘\"",
+      "\"UV를 펼치고 텍셀 밀도를 512px/m로 맞춰 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-geometry-nodes",
+    "name": "blender-geometry-nodes",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-geometry-nodes",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "지오메트리 노드 도구와 절차적 모디파이어를 만들고 디버깅합니다.",
+    "description": "필드와 속성을 다루고, 소켓을 살펴보며, JSON으로 노드 트리를 연결합니다. 지오메트리 인스턴싱, 반복·시뮬레이션 존도 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "값 몇 개로 형태가 바뀌는 절차적 모델을 만들 때",
+      "노드 트리가 예상대로 동작하지 않을 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"표면에 돌을 무작위로 뿌리는 지오메트리 노드를 만들어 줘\"",
+      "\"이 노드 트리에서 인스턴스가 안 보이는 이유를 찾아 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-environment-kits",
+    "name": "blender-environment-kits",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-environment-kits",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "지형을 만들고 나무와 바위를 배치하며 모듈식 키트를 점검합니다.",
+    "description": "노이즈나 하이트맵으로 지형을 만들고, 경사와 높이에 따라 나무·바위를 뿌리고, 바이옴 마스크를 내보냅니다. 벽·바닥 키트가 스냅 격자에 맞는지도 확인합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "게임이나 영상용 야외 환경을 만들 때",
+      "모듈식 건물 조각의 규격을 맞출 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"하이트맵으로 산악 지형을 만들고 나무를 배치해 줘\"",
+      "\"이 벽 모듈들이 2m 격자에 맞는지 확인해 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-gaussian-splats",
+    "name": "blender-gaussian-splats",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-gaussian-splats",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "PLY·SPZ 형식의 3D 가우시안 스플랫 스캔을 살펴보고 가져옵니다.",
+    "description": "점 개수, 불투명도, 회전, 구면 조화 값을 확인하고 일부를 잘라 미리 보거나 걸러 낸 복사본을 만듭니다. 편집은 Blender 5.3이 필요합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "스플랫으로 스캔한 공간을 Blender에서 다룰 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 PLY 스플랫 파일의 점 개수와 상태를 확인해 줘\"",
+      "\"스캔에서 책상 부분만 잘라서 가져와 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-pbr-materials",
+    "name": "blender-pbr-materials",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-pbr-materials",
+    "category": "블렌더",
+    "topic": "재질·텍스처",
+    "tags": [
+      "Blender",
+      "재질·텍스처"
+    ],
+    "summary": "PBR 재질을 만들고 텍스처를 연결합니다.",
+    "description": "Principled BSDF에 텍스처 맵, ORM, 노멀, 러프니스, 투명, 디스플레이스먼트를 올바른 색 공간으로 연결합니다. 모서리 마모, 때, 녹, 데칼, 트림 시트도 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "사실적인 금속, 나무, 천 재질이 필요할 때",
+      "텍스처 맵을 연결했는데 색이 이상할 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 텍스처 폴더로 PBR 재질을 만들어 연결해 줘\"",
+      "\"금속 표면에 모서리 마모와 녹을 추가해 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-texture-baking",
+    "name": "blender-texture-baking",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-texture-baking",
+    "category": "블렌더",
+    "topic": "재질·텍스처",
+    "tags": [
+      "Blender",
+      "재질·텍스처"
+    ],
+    "summary": "노멀 맵, AO, 곡률, 두께, ID, PBR 텍스처 세트를 베이크합니다.",
+    "description": "Cycles로 베이크합니다. 하이폴리 스컬프트의 디테일을 로우폴리 메시로 옮기거나 절차적 재질을 내보내기용 텍스처로 굽습니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "하이폴리 디테일을 게임용 모델에 옮길 때",
+      "노드 재질을 다른 프로그램에서 쓸 텍스처로 만들 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"하이폴리의 디테일을 로우폴리에 노멀 맵으로 구워 줘\"",
+      "\"이 절차적 재질을 2K 텍스처 세트로 베이크해 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-stylized-npr",
+    "name": "blender-stylized-npr",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-stylized-npr",
+    "category": "블렌더",
+    "topic": "재질·텍스처",
+    "tags": [
+      "Blender",
+      "재질·텍스처"
+    ],
+    "summary": "애니메이션풍, 카툰, 셀 셰이딩을 만듭니다.",
+    "description": "툰 밴드, 림 라이트, 잉크 외곽선, 뒤집힌 헐, Line Art, Grease Pencil, 게임용 스타일 렌더링을 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "만화나 애니메이션 느낌의 렌더가 필요할 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 캐릭터에 2단 셀 셰이딩과 외곽선을 적용해 줘\"",
+      "\"림 라이트가 들어간 툰 셰이더를 만들어 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-hair-grooming",
+    "name": "blender-hair-grooming",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-hair-grooming",
+    "category": "블렌더",
+    "topic": "재질·텍스처",
+    "tags": [
+      "Blender",
+      "재질·텍스처"
+    ],
+    "summary": "머리카락, 털, 수염을 표면에 심고 다듬습니다.",
+    "description": "두피 마스크, 가이드 커브, 보간된 가닥, 컬, 뭉침, 가닥 재질을 다룹니다. 게임용 헤어 카드와 텍스처 아틀라스도 만듭니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "캐릭터나 동물의 털을 만들 때",
+      "게임용으로 가벼운 헤어 카드가 필요할 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 캐릭터 머리에 단발 머리카락을 심어 줘\"",
+      "\"이 헤어를 게임용 헤어 카드로 바꿔 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-character-rigging",
+    "name": "blender-character-rigging",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-character-rigging",
+    "category": "블렌더",
+    "topic": "리깅·애니메이션",
+    "tags": [
+      "Blender",
+      "리깅·애니메이션"
+    ],
+    "summary": "아마추어, Rigify 메타리그, 게임용 스켈레톤을 만들고 맞춥니다.",
+    "description": "IK/FK, 스키닝, 웨이트 페인팅, 변형 본을 다룹니다. 관절에서 메시가 무너질 때 스트레스 포즈로 확인합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "캐릭터를 움직일 수 있게 뼈대를 넣을 때",
+      "팔꿈치나 어깨가 찌그러질 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 캐릭터에 Rigify 리그를 맞춰 줘\"",
+      "\"어깨를 들 때 메시가 찌그러져. 웨이트를 고쳐 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-animation",
+    "name": "blender-animation",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-animation",
+    "category": "블렌더",
+    "topic": "리깅·애니메이션",
+    "tags": [
+      "Blender",
+      "리깅·애니메이션"
+    ],
+    "summary": "키프레임, F-커브, 액션 슬롯, NLA 클립으로 애니메이션을 만듭니다.",
+    "description": "Mixamo나 BVH 모션 캡처를 리타깃하고, 컨트롤 리그를 게임 스켈레톤으로 베이크하고, 루트 모션을 추출합니다. 걷기 사이클의 튐과 끊김도 점검합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "오브젝트나 캐릭터에 움직임을 줄 때",
+      "모션 캡처 데이터를 내 캐릭터에 입힐 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"Mixamo 걷기 동작을 이 캐릭터에 리타깃해 줘\"",
+      "\"걷기 사이클에서 발이 튀는 프레임을 찾아 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-facial-shapekeys",
+    "name": "blender-facial-shapekeys",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-facial-shapekeys",
+    "category": "블렌더",
+    "topic": "리깅·애니메이션",
+    "tags": [
+      "Blender",
+      "리깅·애니메이션"
+    ],
+    "summary": "셰이프 키와 얼굴 리그를 설정합니다.",
+    "description": "ARKit 블렌드셰이프, 립싱크 비짐, 좌우 대칭 표정, 보정 모프, 드라이버를 다룹니다. 키가 실제로 메시를 변형하는지도 확인합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "캐릭터 표정과 립싱크를 만들 때",
+      "얼굴 추적 앱과 연동할 블렌드셰이프가 필요할 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"ARKit 블렌드셰이프 52개 이름으로 셰이프 키를 만들어 줘\"",
+      "\"왼쪽 윙크 표정을 오른쪽에 대칭으로 복사해 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-clothing",
+    "name": "blender-clothing",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-clothing",
+    "category": "블렌더",
+    "topic": "리깅·애니메이션",
+    "tags": [
+      "Blender",
+      "리깅·애니메이션"
+    ],
+    "summary": "옷이 포즈와 체형 변화에 따라 캐릭터를 따라가게 합니다.",
+    "description": "셔츠, 바지, 겹쳐 입은 옷에 스킨 웨이트를 옮기고, 가려진 면을 숨기고, 몸이 옷을 뚫고 나오는지 확인합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "리깅된 캐릭터에 옷을 입힐 때",
+      "움직일 때 몸이 옷 밖으로 비칠 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 셔츠를 캐릭터 리그에 맞춰 웨이트를 옮겨 줘\"",
+      "\"포즈를 바꿀 때 몸이 옷을 뚫는 곳을 찾아 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-lighting-lookdev",
+    "name": "blender-lighting-lookdev",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-lighting-lookdev",
+    "category": "블렌더",
+    "topic": "조명·렌더·카메라",
+    "tags": [
+      "Blender",
+      "조명·렌더·카메라"
+    ],
+    "summary": "스튜디오 조명, HDRI 환경, 3점 조명, 제품 배경, 턴테이블을 설정합니다.",
+    "description": "통제된 조명 아래에서 재질을 판단하거나 완성한 에셋을 보여 줄 때 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "모델을 보기 좋게 보여 줄 조명이 필요할 때",
+      "재질이 제대로 나왔는지 확인할 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 제품에 3점 조명과 흰 배경을 설정해 줘\"",
+      "\"HDRI 조명으로 반복되는 턴테이블을 만들어 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-camera-framing",
+    "name": "blender-camera-framing",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-camera-framing",
+    "category": "블렌더",
+    "topic": "조명·렌더·카메라",
+    "tags": [
+      "Blender",
+      "조명·렌더·카메라"
+    ],
+    "summary": "카메라를 피사체에 맞추고 샷 구도를 점검합니다.",
+    "description": "피사체 잘림, 세이프 영역, 제품 노출 범위, 문구 여백, 세로·직교 레이아웃, 렌즈 시프트, 클리핑을 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "피사체가 화면 밖으로 잘릴 때",
+      "세로 영상이나 광고용 여백이 필요할 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 제품이 화면에 꽉 차게 카메라를 맞춰 줘\"",
+      "\"애니메이션 전체에서 캐릭터가 화면 밖으로 나가는지 확인해 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-rendering",
+    "name": "blender-rendering",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-rendering",
+    "category": "블렌더",
+    "topic": "조명·렌더·카메라",
+    "tags": [
+      "Blender",
+      "조명·렌더·카메라"
+    ],
+    "summary": "Cycles, EEVEE, Workbench로 정지 이미지와 애니메이션을 렌더링합니다.",
+    "description": "GPU 선택, 디노이즈, 샘플 수, 색 관리, 다중 카메라 작업, EXR 패스, MP4 출력을 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "최종 이미지를 뽑을 때",
+      "렌더가 너무 느리거나 노이즈가 많을 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 씬을 Cycles로 4K 렌더링해 줘\"",
+      "\"렌더 시간이 너무 길어. 설정을 점검해 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-compositing",
+    "name": "blender-compositing",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-compositing",
+    "category": "블렌더",
+    "topic": "조명·렌더·카메라",
+    "tags": [
+      "Blender",
+      "조명·렌더·카메라"
+    ],
+    "summary": "컴포지터에서 렌더를 마무리합니다.",
+    "description": "배경 이미지를 알파로 합성하고, 노출과 채도를 조정하고, 블룸을 추가합니다. 뷰어와 최종 렌더가 다르게 나올 때 원인을 찾습니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "렌더 후 색과 효과를 다듬을 때",
+      "배경 사진 위에 3D를 합성할 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"렌더에 블룸을 넣고 채도를 조금 낮춰 줘\"",
+      "\"이 배경 사진 위에 렌더를 합성해 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-video-editing",
+    "name": "blender-video-editing",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-video-editing",
+    "category": "블렌더",
+    "topic": "조명·렌더·카메라",
+    "tags": [
+      "Blender",
+      "조명·렌더·카메라"
+    ],
+    "summary": "Blender의 비디오 편집기에서 샷, 영상, 음악, 자막을 편집합니다.",
+    "description": "렌더한 샷과 영상을 이어 MP4나 이미지 시퀀스로 내보냅니다. VFX 매치무브를 위한 특징점 추적과 카메라 솔브도 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "렌더한 샷 여러 개를 한 영상으로 묶을 때",
+      "실사 영상에 3D를 맞춰 넣을 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"렌더한 샷 3개를 크로스페이드로 이어서 MP4로 만들어 줘\"",
+      "\"이 영상의 카메라 움직임을 추적해 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-simulation",
+    "name": "blender-simulation",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-simulation",
+    "category": "블렌더",
+    "topic": "시뮬레이션·효과",
+    "tags": [
+      "Blender",
+      "시뮬레이션·효과"
+    ],
+    "summary": "천, 리지드 바디, 부드러운 천, 머리카락, 유체, 연기를 시뮬레이션합니다.",
+    "description": "핀 고정, 충돌체, 캐시 베이크, 지오메트리 노드 물리를 다루고, 시뮬레이션 결과를 키프레임으로 바꿉니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "천이 자연스럽게 늘어지게 할 때",
+      "물체가 떨어지고 부딪히는 장면을 만들 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"테이블 위에 천이 덮이는 시뮬레이션을 만들어 줘\"",
+      "\"상자들이 쏟아져 쌓이는 리지드 바디를 설정해 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-weather-fx",
+    "name": "blender-weather-fx",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-weather-fx",
+    "category": "블렌더",
+    "topic": "시뮬레이션·효과",
+    "tags": [
+      "Blender",
+      "시뮬레이션·효과"
+    ],
+    "summary": "시간대별 하늘 조명과 비, 눈 같은 날씨 효과를 만듭니다.",
+    "description": "새벽, 골든아워, 일몰, 별이 뜬 달밤의 하늘을 설정하고 노출과 안개를 맞춥니다. 반복되는 비, 눈, 재, 불씨와 젖은 표면, 웅덩이, 번개도 만듭니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "장면의 시간대와 분위기를 바꿀 때",
+      "비나 눈이 내리는 효과가 필요할 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 장면을 해 질 녘 조명으로 바꿔 줘\"",
+      "\"반복 재생되는 비와 젖은 바닥을 추가해 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-asset-qa",
+    "name": "blender-asset-qa",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-asset-qa",
+    "category": "블렌더",
+    "topic": "게임 에셋·내보내기",
+    "tags": [
+      "Blender",
+      "게임 에셋·내보내기"
+    ],
+    "summary": "메시의 결함을 점검하고 여러 각도의 확인 이미지를 만듭니다.",
+    "description": "z-파이팅, 떠 있는 조각, 뒤집힌 노멀, 구멍, UV 결함, 스킨 웨이트, 누락 텍스처를 찾습니다. 납품 전 검수에 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "에셋을 넘기기 전에 문제를 찾을 때",
+      "받은 모델의 품질을 확인할 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 모델을 납품 전에 점검해 줘\"",
+      "\"뒤집힌 노멀과 구멍이 있는지 확인해 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-game-optimization",
+    "name": "blender-game-optimization",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-game-optimization",
+    "category": "블렌더",
+    "topic": "게임 에셋·내보내기",
+    "tags": [
+      "Blender",
+      "게임 에셋·내보내기"
+    ],
+    "summary": "게임 에셋의 삼각형 수, 드로 콜, 텍스처 메모리를 줄입니다.",
+    "description": "모바일, 웹, VR, 데스크톱 기준 예산을 측정하고 메시를 정리하며 LOD를 만듭니다. 충돌 프록시와 인스턴싱도 계획합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "에셋이 너무 무거워 게임에서 느릴 때",
+      "모바일이나 VR 기준에 맞춰야 할 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 에셋을 모바일 기준에 맞게 최적화해 줘\"",
+      "\"LOD 3단계를 만들어 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "el4cteo-blender-skills--skills-blender-export-pipelines",
+    "name": "blender-export-pipelines",
+    "repo": "EL4CTEO/blender-skills",
+    "branch": "main",
+    "path": "skills/blender-export-pipelines",
+    "category": "블렌더",
+    "topic": "게임 에셋·내보내기",
+    "tags": [
+      "Blender",
+      "게임 에셋·내보내기"
+    ],
+    "summary": "Unity, Unreal, Roblox, Godot, 웹으로 에셋을 내보냅니다.",
+    "description": "FBX, glTF/GLB, USD 형식에서 축, 클립, 스케일을 고릅니다. 내보낸 파일을 다시 가져와 크기, UV, 재질, 스킨, 애니메이션이 유지됐는지 비교합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "게임 엔진으로 모델을 넘길 때",
+      "내보낸 뒤 크기나 애니메이션이 깨질 때"
+    ],
+    "howTo": [
+      "Blender 5.2 LTS 또는 5.3과 Python 3.9 이상이 필요합니다.",
+      "실행 중인 Blender에 MCP로 연결하거나, 화면 없이(headless) 명령줄로 실행합니다.",
+      "`blender-core`를 함께 설치합니다. 코드 실행 방법과 다른 `blender-*` 스킬로 가는 안내가 그 안에 있습니다."
+    ],
+    "examples": [
+      "\"이 캐릭터를 Unity용 FBX로 내보내 줘\"",
+      "\"Unreal에서 스케일이 100배로 나와. 원인을 찾아 줘\""
+    ],
+    "repoStars": 8799
+  },
+  {
+    "id": "ra100-blender-claude-plugin--skills-blender-python-scripting",
+    "name": "blender-python-scripting",
+    "repo": "ra100/blender-claude-plugin",
+    "branch": "master",
+    "path": "skills/blender-python-scripting",
+    "category": "블렌더",
+    "topic": "기본·스크립트",
+    "tags": [
+      "Blender",
+      "기본·스크립트"
+    ],
+    "summary": "Blender 5.x Python 스크립팅(bpy) 참고 스킬입니다.",
+    "description": "커스텀 오퍼레이터, UI 패널, 애드온 개발, 컨텍스트 관리, 핸들러, 타이머, 속성 시스템, 일괄 처리를 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "bpy로 자동화 스크립트나 애드온을 짤 때",
+      "API 이름과 사용법을 정확히 확인해야 할 때"
+    ],
+    "howTo": [
+      "Blender 5.x 기준의 노드 목록과 Python API 참고 자료가 함께 들어 있습니다.",
+      "Blender MCP 서버가 연결되어 있으면 그것을 먼저 쓰고, 없으면 bpy 스크립트로 진행합니다."
+    ],
+    "examples": [
+      "\"실행 취소가 되는 커스텀 오퍼레이터를 만들어 줘\"",
+      "\"N 패널에 버튼을 추가하는 코드를 작성해 줘\""
+    ],
+    "repoStars": 36
+  },
+  {
+    "id": "ra100-blender-claude-plugin--skills-blender-geometry-nodes",
+    "name": "blender-geometry-nodes",
+    "repo": "ra100/blender-claude-plugin",
+    "branch": "master",
+    "path": "skills/blender-geometry-nodes",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "Blender 5.x 지오메트리 노드 참고 스킬입니다.",
+    "description": "절차적 모델링, 스캐터링, 메시·커브·볼륨 연산, 시뮬레이션·반복 존을 다루고 Python으로 노드 트리를 만드는 방법을 포함합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "노드 이름과 소켓을 정확히 알아야 할 때",
+      "Python으로 노드 트리를 자동 생성할 때"
+    ],
+    "howTo": [
+      "Blender 5.x 기준의 노드 목록과 Python API 참고 자료가 함께 들어 있습니다.",
+      "Blender MCP 서버가 연결되어 있으면 그것을 먼저 쓰고, 없으면 bpy 스크립트로 진행합니다."
+    ],
+    "examples": [
+      "\"지오메트리 노드로 스캐터 시스템을 만들어 줘\"",
+      "\"이 노드 트리를 Python 코드로 만들어 줘\""
+    ],
+    "repoStars": 36
+  },
+  {
+    "id": "ra100-blender-claude-plugin--skills-blender-modeling-modifiers",
+    "name": "blender-modeling-modifiers",
+    "repo": "ra100/blender-claude-plugin",
+    "branch": "master",
+    "path": "skills/blender-modeling-modifiers",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "Blender 5.x 모디파이어와 bmesh API 참고 스킬입니다.",
+    "description": "SubSurf, Boolean, Array, Mirror, Bevel 모디파이어와 bmesh로 메시를 절차적으로 만드는 방법, 메시 편집 오퍼레이터를 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "스크립트로 모델을 만들거나 수정할 때"
+    ],
+    "howTo": [
+      "Blender 5.x 기준의 노드 목록과 Python API 참고 자료가 함께 들어 있습니다.",
+      "Blender MCP 서버가 연결되어 있으면 그것을 먼저 쓰고, 없으면 bpy 스크립트로 진행합니다."
+    ],
+    "examples": [
+      "\"bmesh로 나선 계단을 만드는 스크립트를 짜 줘\"",
+      "\"Array와 Mirror 모디파이어로 울타리를 만들어 줘\""
+    ],
+    "repoStars": 36
+  },
+  {
+    "id": "ra100-blender-claude-plugin--skills-blender-shader-nodes",
+    "name": "blender-shader-nodes",
+    "repo": "ra100/blender-claude-plugin",
+    "branch": "master",
+    "path": "skills/blender-shader-nodes",
+    "category": "블렌더",
+    "topic": "재질·텍스처",
+    "tags": [
+      "Blender",
+      "재질·텍스처"
+    ],
+    "summary": "Blender 5.x 셰이더 노드 참고 스킬입니다.",
+    "description": "PBR 재질, 절차적 텍스처, Principled BSDF, 유리·금속·피부 셰이더, HDRI 조명을 다루고 Python으로 재질 노드 트리를 만드는 방법을 포함합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "재질 노드를 코드로 만들 때",
+      "유리나 금속 같은 재질 레시피가 필요할 때"
+    ],
+    "howTo": [
+      "Blender 5.x 기준의 노드 목록과 Python API 참고 자료가 함께 들어 있습니다.",
+      "Blender MCP 서버가 연결되어 있으면 그것을 먼저 쓰고, 없으면 bpy 스크립트로 진행합니다."
+    ],
+    "examples": [
+      "\"절차적 대리석 재질을 만들어 줘\"",
+      "\"유리 셰이더를 Python으로 구성해 줘\""
+    ],
+    "repoStars": 36
+  },
+  {
+    "id": "ra100-blender-claude-plugin--skills-blender-animation-rigging",
+    "name": "blender-animation-rigging",
+    "repo": "ra100/blender-claude-plugin",
+    "branch": "master",
+    "path": "skills/blender-animation-rigging",
+    "category": "블렌더",
+    "topic": "리깅·애니메이션",
+    "tags": [
+      "Blender",
+      "리깅·애니메이션"
+    ],
+    "summary": "Blender 5.x 애니메이션·리깅 참고 스킬입니다.",
+    "description": "키프레임, F-커브, 레이어드 액션, 드라이버, 컨스트레인트, 아마추어, IK/FK, 셰이프 키, NLA, 본 컬렉션을 Python으로 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "애니메이션이나 리그를 스크립트로 만들 때"
+    ],
+    "howTo": [
+      "Blender 5.x 기준의 노드 목록과 Python API 참고 자료가 함께 들어 있습니다.",
+      "Blender MCP 서버가 연결되어 있으면 그것을 먼저 쓰고, 없으면 bpy 스크립트로 진행합니다."
+    ],
+    "examples": [
+      "\"이 오브젝트가 위아래로 튀는 키프레임을 스크립트로 넣어 줘\"",
+      "\"팔에 IK 컨스트레인트를 설정해 줘\""
+    ],
+    "repoStars": 36
+  },
+  {
+    "id": "ra100-blender-claude-plugin--skills-blender-scene-rendering",
+    "name": "blender-scene-rendering",
+    "repo": "ra100/blender-claude-plugin",
+    "branch": "master",
+    "path": "skills/blender-scene-rendering",
+    "category": "블렌더",
+    "topic": "조명·렌더·카메라",
+    "tags": [
+      "Blender",
+      "조명·렌더·카메라"
+    ],
+    "summary": "Blender 5.x 씬 설정과 렌더링 참고 스킬입니다.",
+    "description": "렌더 엔진(Cycles/EEVEE), 출력 형식, 가져오기·내보내기(FBX/glTF/OBJ/USD/Alembic), 링크·어펜드, 색 관리, 뷰 레이어를 Python으로 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "렌더 설정과 파일 입출력을 자동화할 때"
+    ],
+    "howTo": [
+      "Blender 5.x 기준의 노드 목록과 Python API 참고 자료가 함께 들어 있습니다.",
+      "Blender MCP 서버가 연결되어 있으면 그것을 먼저 쓰고, 없으면 bpy 스크립트로 진행합니다."
+    ],
+    "examples": [
+      "\"렌더 설정을 Cycles, 128샘플, EXR 출력으로 바꿔 줘\"",
+      "\"이 GLB를 가져와서 씬 중앙에 놓아 줘\""
+    ],
+    "repoStars": 36
+  },
+  {
+    "id": "ra100-blender-claude-plugin--skills-blender-compositing-nodes",
+    "name": "blender-compositing-nodes",
+    "repo": "ra100/blender-claude-plugin",
+    "branch": "master",
+    "path": "skills/blender-compositing-nodes",
+    "category": "블렌더",
+    "topic": "조명·렌더·카메라",
+    "tags": [
+      "Blender",
+      "조명·렌더·카메라"
+    ],
+    "summary": "Blender 5.x 컴포지터 노드 참고 스킬입니다.",
+    "description": "후처리, 색 보정, 디노이즈, 키잉, 글레어, 피사계 심도, 렌더 패스 분리, 다중 레이어 EXR 출력을 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "렌더 후처리를 노드로 구성할 때"
+    ],
+    "howTo": [
+      "Blender 5.x 기준의 노드 목록과 Python API 참고 자료가 함께 들어 있습니다.",
+      "Blender MCP 서버가 연결되어 있으면 그것을 먼저 쓰고, 없으면 bpy 스크립트로 진행합니다."
+    ],
+    "examples": [
+      "\"렌더 패스를 분리해서 다중 레이어 EXR로 저장해 줘\"",
+      "\"글레어와 색 보정 노드를 추가해 줘\""
+    ],
+    "repoStars": 36
+  },
+  {
+    "id": "ra100-blender-claude-plugin--skills-blender-physics-simulation",
+    "name": "blender-physics-simulation",
+    "repo": "ra100/blender-claude-plugin",
+    "branch": "master",
+    "path": "skills/blender-physics-simulation",
+    "category": "블렌더",
+    "topic": "시뮬레이션·효과",
+    "tags": [
+      "Blender",
+      "시뮬레이션·효과"
+    ],
+    "summary": "Blender 5.x 물리 시뮬레이션 참고 스킬입니다.",
+    "description": "리지드 바디, 천, 유체·연기·불(Mantaflow), 소프트 바디, 파티클, 포스 필드, 충돌, 시뮬레이션 베이크와 캐시를 Python으로 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "시뮬레이션 설정을 스크립트로 만들 때"
+    ],
+    "howTo": [
+      "Blender 5.x 기준의 노드 목록과 Python API 참고 자료가 함께 들어 있습니다.",
+      "Blender MCP 서버가 연결되어 있으면 그것을 먼저 쓰고, 없으면 bpy 스크립트로 진행합니다."
+    ],
+    "examples": [
+      "\"Mantaflow로 연기 시뮬레이션을 설정해 줘\"",
+      "\"천 시뮬레이션을 베이크하는 스크립트를 짜 줘\""
+    ],
+    "repoStars": 36
+  },
+  {
+    "id": "kevinbadi-blender-skills--blender-toolkit",
+    "name": "blender-toolkit",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "blender-toolkit",
+    "category": "블렌더",
+    "topic": "기본·스크립트",
+    "tags": [
+      "Blender",
+      "기본·스크립트"
+    ],
+    "summary": "도형 만들기, 재질 관리, Mixamo 애니메이션 리타깃 같은 Blender 작업을 자동화합니다.",
+    "description": "실행 중인 Blender를 실시간으로 조작해 3D 도형을 만들고 재질을 관리하며 Mixamo 애니메이션을 리타깃합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "Blender 기본 조작을 Claude에게 맡길 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다."
+    ],
+    "examples": [
+      "\"빨간 구와 파란 큐브를 나란히 만들어 줘\"",
+      "\"Mixamo 애니메이션을 내 캐릭터에 리타깃해 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "kevinbadi-blender-skills--image-to-3d",
+    "name": "image-to-3d",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "image-to-3d",
+    "category": "블렌더",
+    "topic": "이미지→3D",
+    "tags": [
+      "Blender",
+      "이미지→3D"
+    ],
+    "summary": "사진 한 장을 Meshy API로 3D 모델로 바꿔 Blender에 가져옵니다.",
+    "description": "이미지를 Meshy API에 보내 3D 모델을 만들고, 결과 GLB를 Blender에 가져와 화면 중앙에 맞춥니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "제품 사진으로 3D 모델이 빨리 필요할 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다.",
+      "Meshy API 키가 필요합니다."
+    ],
+    "examples": [
+      "\"이 신발 사진을 3D 모델로 만들어 Blender에 가져와 줘\"",
+      "\"이 이미지를 3D로 바꿔 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "kevinbadi-blender-skills--multi-image-to-3d",
+    "name": "multi-image-to-3d",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "multi-image-to-3d",
+    "category": "블렌더",
+    "topic": "이미지→3D",
+    "tags": [
+      "Blender",
+      "이미지→3D"
+    ],
+    "summary": "같은 물체의 사진 1~4장으로 더 정확한 3D 모델을 만듭니다.",
+    "description": "여러 각도의 사진을 Meshy API에 보내 정확도가 높은 3D 모델을 만들고 Blender에 가져옵니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "앞, 옆, 뒤 사진이 있어 더 정확한 모델을 원할 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다.",
+      "Meshy API 키가 필요합니다."
+    ],
+    "examples": [
+      "\"이 의자의 앞·옆·뒤 사진으로 3D 모델을 만들어 줘\"",
+      "\"사진 3장으로 제품 모델을 만들어 Blender에 넣어 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "kevinbadi-blender-skills--product-polish",
+    "name": "blender-product-polish",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "product-polish",
+    "category": "블렌더",
+    "topic": "제품 영상",
+    "tags": [
+      "Blender",
+      "제품 영상"
+    ],
+    "summary": "가져온 3D 모델에 광택 있는 제품 촬영 마감과 스튜디오 조명을 적용합니다.",
+    "description": "GLB/GLTF 모델을 가져와 매끈한 제품 샷 느낌의 재질과 조명을 적용합니다. AI로 만든 모델을 보기 좋게 다듬을 때 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "AI로 만든 모델이 밋밋해 보일 때",
+      "제품 샷용으로 모델을 다듬을 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다."
+    ],
+    "examples": [
+      "\"이 GLB 모델을 제품 샷처럼 윤이 나게 만들어 줘\"",
+      "\"Meshy로 만든 모델에 스튜디오 조명을 적용해 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "kevinbadi-blender-skills--turntable",
+    "name": "turntable",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "turntable",
+    "category": "블렌더",
+    "topic": "제품 영상",
+    "tags": [
+      "Blender",
+      "제품 영상"
+    ],
+    "summary": "제품 주위를 360도 도는 턴테이블 카메라를 만듭니다.",
+    "description": "제품을 중심으로 카메라가 한 바퀴 도는 기본 제품 소개 애니메이션을 만듭니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "제품을 모든 각도에서 보여 주는 영상이 필요할 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다."
+    ],
+    "examples": [
+      "\"이 제품의 턴테이블 영상을 만들어 줘\"",
+      "\"5초 동안 한 바퀴 도는 카메라를 설정해 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "kevinbadi-blender-skills--perfect-loop",
+    "name": "perfect-loop",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "perfect-loop",
+    "category": "블렌더",
+    "topic": "제품 영상",
+    "tags": [
+      "Blender",
+      "제품 영상"
+    ],
+    "summary": "처음과 끝이 이어지는 360도 반복 턴테이블을 만듭니다.",
+    "description": "첫 프레임과 마지막 프레임이 정확히 맞아 끊김 없이 반복 재생되는 턴테이블을 만듭니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "웹사이트나 SNS에서 반복 재생할 영상이 필요할 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다."
+    ],
+    "examples": [
+      "\"끊김 없이 반복되는 턴테이블 영상을 만들어 줘\"",
+      "\"GIF로 쓸 수 있게 완벽한 루프를 만들어 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "kevinbadi-blender-skills--dynamic-full-loop",
+    "name": "dynamic-full-loop",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "dynamic-full-loop",
+    "category": "블렌더",
+    "topic": "제품 영상",
+    "tags": [
+      "Blender",
+      "제품 영상"
+    ],
+    "summary": "속도 변화를 준 카메라 루프로 제품의 모든 면을 보여 줍니다.",
+    "description": "각 면에서는 천천히, 면 사이는 빠르게 움직이는 카메라 루프입니다. 윗면과 아랫면까지 보여 줍니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "단조로운 회전보다 역동적인 제품 영상이 필요할 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다."
+    ],
+    "examples": [
+      "\"제품의 모든 면을 속도감 있게 보여 주는 카메라를 만들어 줘\"",
+      "\"윗면과 바닥까지 보이는 루프 영상을 만들어 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "kevinbadi-blender-skills--crane-shot",
+    "name": "crane-shot",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "crane-shot",
+    "category": "블렌더",
+    "topic": "제품 영상",
+    "tags": [
+      "Blender",
+      "제품 영상"
+    ],
+    "summary": "카메라가 낮은 곳에서 위로 올라가며 제품 전체를 드러냅니다.",
+    "description": "받침대 위 제품을 극적으로 공개하는 크레인 샷을 만듭니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "제품을 처음 공개하는 장면이 필요할 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다."
+    ],
+    "examples": [
+      "\"받침대 위 제품을 크레인 샷으로 보여 줘\"",
+      "\"아래에서 위로 올라가는 카메라 움직임을 만들어 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "kevinbadi-blender-skills--dolly-rotate",
+    "name": "dolly-rotate",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "dolly-rotate",
+    "category": "블렌더",
+    "topic": "제품 영상",
+    "tags": [
+      "Blender",
+      "제품 영상"
+    ],
+    "summary": "카메라가 앞으로 다가가면서 제품 주위를 돕니다.",
+    "description": "직선 줌보다 역동적인 달리와 회전을 합친 카메라 움직임을 만듭니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "단순한 줌보다 움직임이 있는 소개 영상이 필요할 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다."
+    ],
+    "examples": [
+      "\"제품에 다가가면서 도는 카메라를 만들어 줘\"",
+      "\"달리 회전 샷으로 4초 영상을 만들어 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "kevinbadi-blender-skills--slow-zoom",
+    "name": "slow-zoom",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "slow-zoom",
+    "category": "블렌더",
+    "topic": "제품 영상",
+    "tags": [
+      "Blender",
+      "제품 영상"
+    ],
+    "summary": "제품의 핵심 부분으로 천천히 다가가는 줌을 만듭니다.",
+    "description": "강조할 디테일을 향해 천천히 밀고 들어가는 영화 같은 줌으로 공개 효과를 냅니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "로고나 특정 부위를 강조하고 싶을 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다."
+    ],
+    "examples": [
+      "\"제품 로고 쪽으로 천천히 줌인해 줘\"",
+      "\"버튼 부분을 강조하는 슬로 줌 영상을 만들어 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "kevinbadi-blender-skills--polyhaven-studio-setup",
+    "name": "polyhaven-studio-setup",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "polyhaven-studio-setup",
+    "category": "블렌더",
+    "topic": "제품 영상",
+    "tags": [
+      "Blender",
+      "제품 영상"
+    ],
+    "summary": "PolyHaven의 HDRI와 바닥 재질로 제품 촬영 스튜디오를 만듭니다.",
+    "description": "PolyHaven의 HDRI 조명과 PBR 바닥 재질로 전문적인 제품 촬영 환경을 구성합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "제품 촬영용 배경과 조명을 빨리 갖출 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다.",
+      "PolyHaven에서 HDRI와 재질을 내려받아 사용합니다."
+    ],
+    "examples": [
+      "\"PolyHaven HDRI로 제품 촬영 스튜디오를 만들어 줘\"",
+      "\"쇼룸 같은 장면을 구성해 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "kevinbadi-blender-skills--polyhaven-scene-builder",
+    "name": "polyhaven-scene-builder",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "polyhaven-scene-builder",
+    "category": "블렌더",
+    "topic": "제품 영상",
+    "tags": [
+      "Blender",
+      "제품 영상"
+    ],
+    "summary": "PolyHaven 에셋으로 제품 장면 전체를 구성합니다.",
+    "description": "HDRI 환경, 텍스처가 입혀진 바닥이나 받침대, 필요하면 3D 모델 소품까지 배치해 제품 장면을 만듭니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "제품만 있고 배경 장면이 없을 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다.",
+      "PolyHaven에서 HDRI와 재질을 내려받아 사용합니다."
+    ],
+    "examples": [
+      "\"이 제품을 나무 받침대 위에 놓은 장면을 만들어 줘\"",
+      "\"제품 쇼케이스 장면을 구성해 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "kevinbadi-blender-skills--polyhaven-hdri-showcase",
+    "name": "polyhaven-hdri-showcase",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "polyhaven-hdri-showcase",
+    "category": "블렌더",
+    "topic": "제품 영상",
+    "tags": [
+      "Blender",
+      "제품 영상"
+    ],
+    "summary": "같은 제품을 여러 HDRI 환경에서 렌더해 비교 그리드를 만듭니다.",
+    "description": "여러 조명 환경에서 제품을 렌더링하고 결과를 한 장의 비교 이미지로 정리합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "어떤 조명이 제품에 어울리는지 비교할 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다.",
+      "PolyHaven에서 HDRI와 재질을 내려받아 사용합니다."
+    ],
+    "examples": [
+      "\"이 제품을 HDRI 4종으로 렌더해서 비교해 줘\"",
+      "\"실내와 야외 조명에서 어떻게 보이는지 보여 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "kevinbadi-blender-skills--polyhaven-material-swap",
+    "name": "polyhaven-material-swap",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "polyhaven-material-swap",
+    "category": "블렌더",
+    "topic": "제품 영상",
+    "tags": [
+      "Blender",
+      "제품 영상"
+    ],
+    "summary": "제품에 여러 PolyHaven 재질을 바꿔 가며 렌더합니다.",
+    "description": "재질을 차례로 적용해 색상과 마감 옵션별 이미지를 만듭니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "제품의 색상이나 마감 옵션을 보여 줄 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다.",
+      "PolyHaven에서 HDRI와 재질을 내려받아 사용합니다."
+    ],
+    "examples": [
+      "\"이 제품을 금속, 나무, 대리석 재질로 각각 렌더해 줘\"",
+      "\"마감 옵션 비교 이미지를 만들어 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "kevinbadi-blender-skills--polyhaven-texture-apply",
+    "name": "polyhaven-texture-apply",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "polyhaven-texture-apply",
+    "category": "블렌더",
+    "topic": "재질·텍스처",
+    "tags": [
+      "Blender",
+      "재질·텍스처"
+    ],
+    "summary": "PolyHaven의 PBR 텍스처를 오브젝트에 적용합니다.",
+    "description": "금속, 나무, 콘크리트, 천 같은 사실적인 PBR 텍스처를 PolyHaven에서 가져와 오브젝트에 입힙니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "오브젝트를 특정 재질처럼 보이게 할 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다.",
+      "PolyHaven에서 HDRI와 재질을 내려받아 사용합니다."
+    ],
+    "examples": [
+      "\"이 테이블에 나무 텍스처를 입혀 줘\"",
+      "\"이 바닥을 대리석처럼 보이게 해 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "kevinbadi-blender-skills--threejs-export",
+    "name": "blender-threejs-export",
+    "repo": "kevinbadi/blender-skills",
+    "branch": "main",
+    "path": "threejs-export",
+    "category": "블렌더",
+    "topic": "게임 에셋·내보내기",
+    "tags": [
+      "Blender",
+      "게임 에셋·내보내기"
+    ],
+    "summary": "현재 씬을 GLB로 내보내고 Three.js 뷰어 HTML을 만듭니다.",
+    "description": "씬을 GLB로 내보낸 뒤 궤도 컨트롤, 조명, 자동 회전이 들어간 Three.js 뷰어 HTML 파일을 생성합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "3D 모델을 웹사이트에서 돌려 볼 수 있게 할 때"
+    ],
+    "howTo": [
+      "Blender MCP로 실행 중인 Blender에 연결해 사용합니다."
+    ],
+    "examples": [
+      "\"이 모델을 웹에서 볼 수 있게 Three.js 뷰어로 내보내 줘\"",
+      "\"GLB와 뷰어 HTML을 만들어 줘\""
+    ],
+    "repoStars": 559
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-blender-director",
+    "name": "blender-director",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/blender-director",
+    "category": "블렌더",
+    "topic": "기본·스크립트",
+    "tags": [
+      "Blender",
+      "기본·스크립트"
+    ],
+    "summary": "Blender 에셋 작업의 시작점으로, 제작 순서를 계획하고 전문 스킬로 연결합니다.",
+    "description": "에셋 작업을 시작할 때, 제작 파이프라인을 계획할 때, 여러 분야를 조율할 때, 참고 사진이나 콘셉트 아트에 맞출 때 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "어떤 순서로 만들어야 할지 모를 때",
+      "참고 이미지와 비슷하게 만들고 싶을 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 콘셉트 아트와 같은 게임용 소품을 만들자. 계획부터 세워 줘\"",
+      "\"캐릭터를 모델링부터 내보내기까지 진행해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-scene-assembly",
+    "name": "scene-assembly",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/scene-assembly",
+    "category": "블렌더",
+    "topic": "기본·스크립트",
+    "tags": [
+      "Blender",
+      "기본·스크립트"
+    ],
+    "summary": "컬렉션, 링크, 오버라이드로 큰 씬을 구성합니다.",
+    "description": "스트리밍하기 좋은 구조로 씬을 정리하고 세트를 조립합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "에셋이 많은 대형 장면을 구성할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"여러 .blend 파일의 에셋을 링크해서 마을 장면을 조립해 줘\"",
+      "\"이 씬을 컬렉션으로 정리해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-blender-modeler",
+    "name": "blender-modeler",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/blender-modeler",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "Edit Mode, 모디파이어, 컬렉션을 다루는 기본 모델링 스킬입니다.",
+    "description": "일반적인 3D 모델링, 블록아웃, 정리, 비파괴 작업, 정밀 모델링, 씬 정리에 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "특정 분야가 아닌 일반 모델링 작업",
+      "형태를 빠르게 잡는 블록아웃"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"방 하나를 블록아웃으로 잡아 줘\"",
+      "\"이 메시의 지저분한 부분을 정리해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-hard-surface",
+    "name": "hard-surface",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/hard-surface",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "SF, 산업, 군용, 차량, 무기, 로봇 같은 하드서피스 모델을 만듭니다.",
+    "description": "불리언·베벨 작업, 패널 라인, 그리블, 모따기를 다룹니다. 기계적인 소품에 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "기계나 SF 느낌의 소품을 만들 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"패널 라인이 있는 SF 상자를 모델링해 줘\"",
+      "\"이 로봇 팔에 그리블 디테일을 추가해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-prop-artist",
+    "name": "prop-artist",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/prop-artist",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "가구, 도구, 생활용품 같은 일상 소품을 모델링합니다.",
+    "description": "하드서피스 스킬이 지나치게 기계적일 때 쓰는, 현실적인 소품용 스킬입니다. 킷배시 부품과 게임용 소품도 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "장면을 채울 생활 소품이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"낡은 나무 의자를 모델링해 줘\"",
+      "\"주방 소품 세트를 만들어 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-character-artist",
+    "name": "character-artist",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/character-artist",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "인체 해부, 얼굴 토폴로지, 옷, 머리카락을 갖춘 캐릭터를 모델링합니다.",
+    "description": "게임 캐릭터, 얼굴 표정, 애니메이션이 가능한 메시를 만들 때 씁니다. 사실적·스타일화 캐릭터를 모두 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "게임이나 영상용 캐릭터를 만들 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"스타일화된 여성 전사 캐릭터의 기본 메시를 만들어 줘\"",
+      "\"표정 애니메이션이 가능한 얼굴 토폴로지로 만들어 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-creature-artist",
+    "name": "creature-artist",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/creature-artist",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "판타지 생물, 외계인, 괴물을 모델링합니다.",
+    "description": "해부학적으로 그럴듯하고 움직임이 자연스러운 크리처를 설계합니다. 블록아웃, 근육 흐름, 골격 구조를 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "사람이 아닌 생물 캐릭터를 만들 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"네 발 달린 용의 블록아웃을 만들어 줘\"",
+      "\"이 괴물의 근육 흐름을 다듬어 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-vehicle-artist",
+    "name": "vehicle-artist",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/vehicle-artist",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "자동차, 트럭, 항공기, 배, 메카 같은 탈것을 모델링합니다.",
+    "description": "비례와 패널 흐름을 맞추고 게임용 LOD를 고려해 차량 에셋을 만듭니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "탈것 에셋이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"로우폴리 픽업트럭을 모델링해 줘\"",
+      "\"이 자동차의 패널 라인을 정리해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-environment-artist",
+    "name": "environment-artist",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/environment-artist",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "모듈식 키트, 건물, 지형, 식생으로 환경을 만듭니다.",
+    "description": "게임에 최적화된 환경과 공간으로 이야기를 전하는 장면 구성을 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "게임 레벨이나 배경 환경을 만들 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"중세 마을용 모듈식 건물 키트를 만들어 줘\"",
+      "\"이 폐허 장면의 구성을 잡아 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-vegetation-artist",
+    "name": "vegetation-artist",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/vegetation-artist",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "나무, 식물, 풀 카드 같은 식생 에셋을 만듭니다.",
+    "description": "캐노피 LOD와 게임용 잎 아틀라스까지 포함해 식생을 제작합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "야외 장면에 나무와 풀이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"게임용 활엽수 한 그루를 LOD와 함께 만들어 줘\"",
+      "\"풀 카드와 잎 아틀라스를 만들어 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-archviz",
+    "name": "archviz",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/archviz",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "실내외 건축 시각화를 만듭니다.",
+    "description": "실제 치수, 카메라 구도, PBR 재질을 맞추고 정지 이미지나 애니메이션으로 납품합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "인테리어나 건물 외관 이미지를 만들 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"4x5m 거실을 실제 치수로 만들고 렌더해 줘\"",
+      "\"이 평면도대로 건물 외관을 시각화해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-sculpting",
+    "name": "sculpting",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/sculpting",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "유기적·하드서피스 디테일을 스컬프팅합니다.",
+    "description": "Dyntopo, 멀티레졸루션, 브러시, 알파를 써서 주름과 손상 같은 세밀한 표면 디테일을 넣습니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "리토폴로지 전에 고해상도 디테일이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 갑옷에 긁힌 자국과 찌그러짐을 스컬프팅해 줘\"",
+      "\"얼굴에 주름 디테일을 추가해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-retopology",
+    "name": "retopology",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/retopology",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "애니메이션이 가능한 쿼드 위주의 로우폴리 메시로 리토폴로지합니다.",
+    "description": "엣지 루프와 폴리곤 흐름을 맞춥니다. 스컬프팅이나 하이폴리 모델링 뒤, 리깅 전에 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "스컬프트한 모델을 움직일 수 있는 메시로 바꿀 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 스컬프트를 애니메이션용으로 리토폴로지해 줘\"",
+      "\"관절 부위에 엣지 루프를 추가해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-procedural-modeling",
+    "name": "procedural-modeling",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/procedural-modeling",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "바위, 건물, 식생, 도로, 지형, 배관을 절차적으로 만듭니다.",
+    "description": "지오메트리 노드와 모디파이어 기반 작업으로 절차적 에셋을 만듭니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "비슷한 에셋을 여러 변형으로 찍어 내야 할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"무작위 모양의 바위 생성기를 만들어 줘\"",
+      "\"곡선을 따라 배관이 생기게 해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-geometry-nodes",
+    "name": "geometry-nodes",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/geometry-nodes",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "지오메트리 노드로 절차적 모델과 스캐터 시스템을 만듭니다.",
+    "description": "식생, 건물, 배관, 케이블, 재사용 가능한 노드 그룹을 만듭니다. 절차적 에셋 생성과 인스턴싱에 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "오브젝트를 대량으로 배치할 때",
+      "재사용할 노드 그룹이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"지형 위에 풀과 꽃을 뿌리는 스캐터를 만들어 줘\"",
+      "\"두 점 사이에 늘어지는 케이블 노드를 만들어 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-set-dressing",
+    "name": "set-dressing",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/set-dressing",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "소품을 배치해 공간에 이야기를 입힙니다.",
+    "description": "소품 밀도, 이야기가 보이는 묶음, 가독성 규칙에 따라 실내외 장면을 꾸밉니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "빈 장면을 사람이 산 흔적이 있게 채울 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 방을 누군가 급히 떠난 것처럼 꾸며 줘\"",
+      "\"책상 위에 소품을 자연스럽게 배치해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-uv-workflow",
+    "name": "uv-workflow",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/uv-workflow",
+    "category": "블렌더",
+    "topic": "재질·텍스처",
+    "tags": [
+      "Blender",
+      "재질·텍스처"
+    ],
+    "summary": "UV 이음새, 패킹, 텍셀 밀도, UDIM, 라이트맵 UV를 다룹니다.",
+    "description": "텍스처 작업과 엔진 내보내기를 위해 메시의 UV를 준비합니다. 모듈식 UV 레이아웃도 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "텍스처를 입히기 전에 UV를 펼칠 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 모델의 UV를 이음새가 덜 보이게 펼쳐 줘\"",
+      "\"라이트맵용 두 번째 UV를 만들어 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-materials",
+    "name": "materials",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/materials",
+    "category": "블렌더",
+    "topic": "재질·텍스처",
+    "tags": [
+      "Blender",
+      "재질·텍스처"
+    ],
+    "summary": "PBR과 스타일화 재질을 만듭니다.",
+    "description": "금속, 나무, 콘크리트, 천, 유리, 먼지, 녹, 절차적 셰이더를 만듭니다. 룩 개발과 재질 재사용에 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "오브젝트에 어울리는 재질이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"녹슨 철판 재질을 만들어 줘\"",
+      "\"이 컵에 반투명 유리 재질을 적용해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-texture-workflow",
+    "name": "texture-workflow",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/texture-workflow",
+    "category": "블렌더",
+    "topic": "재질·텍스처",
+    "tags": [
+      "Blender",
+      "재질·텍스처"
+    ],
+    "summary": "아틀라스, 맵 베이킹, 데칼, 텍스처 메모리 최적화를 다룹니다.",
+    "description": "AO·곡률·노멀·러프니스 맵을 굽고 게임용 텍스처 파이프라인을 구성합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "게임용 텍스처 세트를 만들 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 소품들의 텍스처를 아틀라스 하나로 합쳐 줘\"",
+      "\"AO와 노멀 맵을 베이크해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-hair-groom",
+    "name": "hair-groom",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/hair-groom",
+    "category": "블렌더",
+    "topic": "재질·텍스처",
+    "tags": [
+      "Blender",
+      "재질·텍스처"
+    ],
+    "summary": "커브, 파티클 헤어, 지오메트리 노드, 헤어 카드로 머리카락과 털을 만듭니다.",
+    "description": "캐릭터와 크리처의 털, 실시간용 헤어 카드를 제작합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "캐릭터 머리카락이나 동물 털을 만들 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 늑대에 털을 입혀 줘\"",
+      "\"게임용 헤어 카드로 포니테일을 만들어 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-lookdev",
+    "name": "lookdev",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/lookdev",
+    "category": "블렌더",
+    "topic": "재질·텍스처",
+    "tags": [
+      "Blender",
+      "재질·텍스처"
+    ],
+    "summary": "재질, 조명, 카메라를 함께 조정하며 셰이딩이 맞을 때까지 반복합니다.",
+    "description": "스크린샷을 비교해 가며 에셋의 셰이딩이 올바르게 읽히는지 확인하는 룩 개발 절차입니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "재질이 조명 아래에서 의도대로 보이는지 확인할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 에셋을 참고 이미지와 비슷해질 때까지 룩 개발해 줘\"",
+      "\"재질이 너무 플라스틱 같아 보여. 조정해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-rigging",
+    "name": "rigging",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/rigging",
+    "category": "블렌더",
+    "topic": "리깅·애니메이션",
+    "tags": [
+      "Blender",
+      "리깅·애니메이션"
+    ],
+    "summary": "아마추어, IK/FK, 컨스트레인트, 웨이트 페인팅으로 리그를 만듭니다.",
+    "description": "기계 리그, 얼굴 리그, 드라이버까지 다룹니다. 변형되는 에셋을 애니메이션하기 전에 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "모델을 움직일 수 있게 만들 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 로봇 팔에 기계식 리그를 만들어 줘\"",
+      "\"캐릭터 다리에 IK를 설정해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-animation",
+    "name": "animation",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/animation",
+    "category": "블렌더",
+    "topic": "리깅·애니메이션",
+    "tags": [
+      "Blender",
+      "리깅·애니메이션"
+    ],
+    "summary": "걷기·달리기·대기 사이클, 전투, 기계, 카메라 애니메이션을 만듭니다.",
+    "description": "컨스트레인트, 그래프 에디터, NLA 작업으로 게임용 애니메이션을 제작합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "게임 캐릭터의 동작이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 캐릭터의 걷기 사이클을 만들어 줘\"",
+      "\"문이 열리는 기계 애니메이션을 만들어 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-lighting",
+    "name": "lighting",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/lighting",
+    "category": "블렌더",
+    "topic": "조명·렌더·카메라",
+    "tags": [
+      "Blender",
+      "조명·렌더·카메라"
+    ],
+    "summary": "3점 조명, HDRI, 볼류메트릭, 림 라이트로 분위기를 만듭니다.",
+    "description": "영화와 게임용 조명, 공포 조명까지 다룹니다. 룩 개발과 장면 분위기 설정에 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "장면의 분위기를 조명으로 잡을 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 복도를 으스스한 분위기로 조명해 줘\"",
+      "\"캐릭터에 림 라이트를 추가해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-camera-cinematography",
+    "name": "camera-cinematography",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/camera-cinematography",
+    "category": "블렌더",
+    "topic": "조명·렌더·카메라",
+    "tags": [
+      "Blender",
+      "조명·렌더·카메라"
+    ],
+    "summary": "구도, 렌즈, 카메라 애니메이션 같은 영화적 카메라 작업을 합니다.",
+    "description": "기본 렌더 설정을 넘어 프레이밍, 구성, 샷 언어를 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "장면을 영화처럼 보이게 찍고 싶을 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 장면을 로우 앵글 광각으로 잡아 줘\"",
+      "\"캐릭터를 따라가는 트래킹 샷을 만들어 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-rendering",
+    "name": "rendering",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/rendering",
+    "category": "블렌더",
+    "topic": "조명·렌더·카메라",
+    "tags": [
+      "Blender",
+      "조명·렌더·카메라"
+    ],
+    "summary": "Cycles와 Eevee로 렌더링합니다.",
+    "description": "샘플링, 디노이즈, 카메라 설정, 렌더 패스, 색 관리, 렌더 최적화를 다룹니다. 최종 출력과 룩 확인에 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "최종 이미지를 뽑을 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 장면을 Cycles로 렌더링해 줘\"",
+      "\"렌더 노이즈를 줄여 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-compositing",
+    "name": "compositing",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/compositing",
+    "category": "블렌더",
+    "topic": "조명·렌더·카메라",
+    "tags": [
+      "Blender",
+      "조명·렌더·카메라"
+    ],
+    "summary": "컴포지터에서 렌더 패스를 합치고 색을 보정합니다.",
+    "description": "뷰티 스택, 렌더 패스, 색 보정, 글레어, 납품용 출력을 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "렌더 결과를 후처리할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"렌더에 글레어와 색 보정을 넣어 줘\"",
+      "\"렌더 패스를 합쳐 최종 이미지를 만들어 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-cloth-sim",
+    "name": "cloth-sim",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/cloth-sim",
+    "category": "블렌더",
+    "topic": "시뮬레이션·효과",
+    "tags": [
+      "Blender",
+      "시뮬레이션·효과"
+    ],
+    "summary": "옷 블록아웃과 천 시뮬레이션을 만들고 결과를 굽습니다.",
+    "description": "핀 그룹을 설정하고 시뮬레이션 결과를 셰이프 키나 캐시로 베이크합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "캐릭터 옷이나 천 소품을 자연스럽게 만들 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"캐릭터에 망토를 입히고 시뮬레이션해 줘\"",
+      "\"천 시뮬레이션 결과를 셰이프 키로 구워 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-physics-sim",
+    "name": "physics-sim",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/physics-sim",
+    "category": "블렌더",
+    "topic": "시뮬레이션·효과",
+    "tags": [
+      "Blender",
+      "시뮬레이션·효과"
+    ],
+    "summary": "리지드 바디, 소프트 바디, 파괴 효과를 설정합니다.",
+    "description": "컨스트레인트, 셀 프랙처 파편, 베이크된 캐시를 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "물체가 부서지거나 무너지는 장면이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"벽이 무너지는 파괴 시뮬레이션을 만들어 줘\"",
+      "\"공이 떨어져 튀는 리지드 바디를 설정해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-vfx-fx",
+    "name": "vfx-fx",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/vfx-fx",
+    "category": "블렌더",
+    "topic": "시뮬레이션·효과",
+    "tags": [
+      "Blender",
+      "시뮬레이션·효과"
+    ],
+    "summary": "연기, 불, 파티클, 궤적 같은 VFX를 만듭니다.",
+    "description": "영화와 게임용 효과를 지오메트리 노드 FX 설정까지 포함해 만듭니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "장면에 불이나 연기 효과가 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"모닥불 효과를 만들어 줘\"",
+      "\"검을 휘두를 때 남는 궤적 효과를 만들어 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-asset-optimization",
+    "name": "asset-optimization",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/asset-optimization",
+    "category": "블렌더",
+    "topic": "게임 에셋·내보내기",
+    "tags": [
+      "Blender",
+      "게임 에셋·내보내기"
+    ],
+    "summary": "에셋의 폴리곤 수, 토폴로지, UV, 재질 수, 이름을 검증하고 최적화합니다.",
+    "description": "게임에서 쓸 수 있는 성능이 나오는지 확인합니다. 제작 에셋을 내보내기 전에 씁니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "에셋을 내보내기 전에 점검할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 에셋이 게임용 기준에 맞는지 검증해 줘\"",
+      "\"재질 수를 줄여 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-lod-pipeline",
+    "name": "lod-pipeline",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/lod-pipeline",
+    "category": "블렌더",
+    "topic": "게임 에셋·내보내기",
+    "tags": [
+      "Blender",
+      "게임 에셋·내보내기"
+    ],
+    "summary": "게임 메시의 LOD를 만들고 이름과 화면 크기 기준을 맞춥니다.",
+    "description": "LOD 생성, 이름 규칙, 화면 크기 목표, 검증을 전담합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "멀리서 볼 때 가벼운 모델이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 건물의 LOD0~LOD3을 만들어 줘\"",
+      "\"LOD 이름을 Unreal 규칙에 맞춰 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-collision-proxy",
+    "name": "collision-proxy",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/collision-proxy",
+    "category": "블렌더",
+    "topic": "게임 에셋·내보내기",
+    "tags": [
+      "Blender",
+      "게임 에셋·내보내기"
+    ],
+    "summary": "게임용 충돌 프록시 메시를 만듭니다.",
+    "description": "UCX/UHX 이름 규칙, 컨벡스 헐, 캡슐, 단순한 충돌 메시를 만듭니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "게임 엔진에서 쓸 충돌 메시가 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 바위에 UCX 충돌 메시를 만들어 줘\"",
+      "\"캐릭터용 캡슐 콜라이더를 만들어 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-export-pipeline",
+    "name": "export-pipeline",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/export-pipeline",
+    "category": "블렌더",
+    "topic": "게임 에셋·내보내기",
+    "tags": [
+      "Blender",
+      "게임 에셋·내보내기"
+    ],
+    "summary": "FBX, GLTF, OBJ, USD, Alembic으로 내보내고 결과를 검증합니다.",
+    "description": "스케일, 피벗, 회전, 노멀, 재질, 애니메이션, 충돌이 제대로 나갔는지 확인합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "다른 프로그램으로 에셋을 넘길 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 에셋을 FBX로 내보내고 스케일을 확인해 줘\"",
+      "\"애니메이션을 포함해 GLTF로 내보내 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-unity-export",
+    "name": "unity-export",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/unity-export",
+    "category": "블렌더",
+    "topic": "게임 에셋·내보내기",
+    "tags": [
+      "Blender",
+      "게임 에셋·내보내기"
+    ],
+    "summary": "Unity에 맞춰 Blender 에셋을 내보냅니다.",
+    "description": "스케일, 축, 재질, 휴머노이드·제네릭 리그, LOD, 충돌 가져오기를 Unity 기준으로 맞춥니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "Unity 프로젝트에 넣을 에셋을 준비할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 캐릭터를 Unity 휴머노이드 리그에 맞게 내보내 줘\"",
+      "\"Unity에서 축이 돌아가. 내보내기 설정을 고쳐 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-unreal-export",
+    "name": "unreal-export",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/unreal-export",
+    "category": "블렌더",
+    "topic": "게임 에셋·내보내기",
+    "tags": [
+      "Blender",
+      "게임 에셋·내보내기"
+    ],
+    "summary": "Unreal Engine에 맞춰 Blender 에셋을 내보냅니다.",
+    "description": "FBX 스케일, LOD, UCX 충돌, 소켓, 재질, 스켈레탈 메시 작업을 Unreal 기준으로 맞춥니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "Unreal 프로젝트에 넣을 에셋을 준비할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 무기를 소켓과 함께 Unreal용으로 내보내 줘\"",
+      "\"UCX 충돌을 포함해 FBX로 내보내 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-godot-export",
+    "name": "godot-export",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/godot-export",
+    "category": "블렌더",
+    "topic": "게임 에셋·내보내기",
+    "tags": [
+      "Blender",
+      "게임 에셋·내보내기"
+    ],
+    "summary": "Godot에 맞춰 GLTF/GLB로 내보냅니다.",
+    "description": "스케일, 재질, 애니메이션 클립, 충돌 모양을 Godot 기준으로 맞춥니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "Godot 프로젝트에 넣을 에셋을 준비할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 모델을 Godot용 GLB로 내보내 줘\"",
+      "\"애니메이션 클립을 나눠서 내보내 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-qa-review",
+    "name": "qa-review",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/qa-review",
+    "category": "블렌더",
+    "topic": "게임 에셋·내보내기",
+    "tags": [
+      "Blender",
+      "게임 에셋·내보내기"
+    ],
+    "summary": "뷰포트 스크린샷과 체크리스트로 에셋을 검수합니다.",
+    "description": "검증 체크리스트와 이름 점검을 거쳐 출시 가능 여부를 판정합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "에셋이 완성됐는지 마지막으로 확인할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 에셋을 검수하고 출시해도 되는지 판정해 줘\"",
+      "\"이름 규칙 위반을 찾아 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-meshy-3d",
+    "name": "meshy-3d",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/meshy-3d",
+    "category": "블렌더",
+    "topic": "이미지→3D",
+    "tags": [
+      "Blender",
+      "이미지→3D"
+    ],
+    "summary": "Meshy로 텍스트나 이미지에서 3D 에셋을 만들고 Blender에 가져옵니다.",
+    "description": "텍스트→3D, 이미지→3D, 다중 이미지→3D, 기존 모델의 텍스처 다시 입히기를 Meshy로 진행합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "모델링 없이 빠르게 에셋 초안이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"Meshy로 나무 보물 상자를 만들어 줘\"",
+      "\"이 모델의 텍스처를 Meshy로 다시 입혀 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-realistic-style",
+    "name": "realistic-style",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/realistic-style",
+    "category": "블렌더",
+    "topic": "아트 스타일",
+    "tags": [
+      "Blender",
+      "아트 스타일"
+    ],
+    "summary": "사실적인 AAA 게임·영상용 아트 방향을 잡습니다.",
+    "description": "포토그래메트리 정리, 실제 치수, 하이폴리 작업, 정확한 PBR, 스캔 최적화를 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "실사에 가까운 결과가 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 소품을 실사 느낌으로 만들어 줘\"",
+      "\"스캔 모델을 정리해서 사실적으로 렌더해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-stylized-style",
+    "name": "stylized-style",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/stylized-style",
+    "category": "블렌더",
+    "topic": "아트 스타일",
+    "tags": [
+      "Blender",
+      "아트 스타일"
+    ],
+    "summary": "스타일화된 아트 방향을 잡습니다.",
+    "description": "형태 언어, 과장, 색 조화, NPR 렌더링, 핸드페인티드 에셋 작업을 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "사실적이지 않은 게임·애니메이션 스타일이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 집을 과장된 스타일화 형태로 만들어 줘\"",
+      "\"핸드페인티드 느낌으로 텍스처를 입혀 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-anime-style",
+    "name": "anime-style",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/anime-style",
+    "category": "블렌더",
+    "topic": "아트 스타일",
+    "tags": [
+      "Blender",
+      "아트 스타일"
+    ],
+    "summary": "애니메이션·셀 셰이딩 아트 방향을 잡습니다.",
+    "description": "뚜렷한 색 경계, 툰 셰이더, 깔끔한 실루엣, 애니메이션 비례를 적용합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "애니메이션풍 캐릭터나 장면이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 캐릭터를 애니메이션 스타일로 셰이딩해 줘\"",
+      "\"애니메이션 비례로 얼굴을 조정해 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-lowpoly-style",
+    "name": "lowpoly-style",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/lowpoly-style",
+    "category": "블렌더",
+    "topic": "아트 스타일",
+    "tags": [
+      "Blender",
+      "아트 스타일"
+    ],
+    "summary": "PS1/PS2 시대풍 로우폴리 아트 방향을 잡습니다.",
+    "description": "읽기 쉬운 실루엣, 최소한의 폴리곤, 단순한 재질로 분위기를 냅니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "레트로 로우폴리 게임 에셋이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 캐릭터를 PS1 스타일 로우폴리로 만들어 줘\"",
+      "\"300 폴리곤 이하로 나무를 만들어 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-voxel-style",
+    "name": "voxel-style",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/voxel-style",
+    "category": "블렌더",
+    "topic": "아트 스타일",
+    "tags": [
+      "Blender",
+      "아트 스타일"
+    ],
+    "summary": "복셀·블록 스타일 아트 방향을 잡습니다.",
+    "description": "블록 격자 모델링, 제한된 팔레트, 청크에 맞는 에셋 규칙을 적용합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "블록으로 이루어진 세계의 에셋이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"복셀 스타일 집을 만들어 줘\"",
+      "\"16색 팔레트로 복셀 캐릭터를 만들어 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-isometric-style",
+    "name": "isometric-style",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/isometric-style",
+    "category": "블렌더",
+    "topic": "아트 스타일",
+    "tags": [
+      "Blender",
+      "아트 스타일"
+    ],
+    "summary": "아이소메트릭·전략 게임용 아트 방향을 잡습니다.",
+    "description": "디오라마 구도, 정확한 아이소메트릭 카메라, 읽기 쉬운 실루엣, 타일 에셋 규칙을 적용합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "아이소메트릭 시점의 게임 에셋이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"아이소메트릭 카메라로 마을 디오라마를 렌더해 줘\"",
+      "\"타일 규격에 맞는 건물 에셋을 만들어 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-horror-style",
+    "name": "horror-style",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/horror-style",
+    "category": "블렌더",
+    "topic": "아트 스타일",
+    "tags": [
+      "Blender",
+      "아트 스타일"
+    ],
+    "summary": "심리 공포 분위기의 아트 방향을 잡습니다.",
+    "description": "사일런트 힐, 바이오하자드 같은 작품에서 영감을 받은 황량한 산업 환경과 분위기를 만듭니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "공포 게임의 환경과 분위기를 만들 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"이 병원 복도를 심리 공포 분위기로 만들어 줘\"",
+      "\"버려진 공장 장면의 분위기를 잡아 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "arjun988-blender-skills--.claude-skills-psx-horror-style",
+    "name": "psx-horror-style",
+    "repo": "arjun988/blender-skills",
+    "branch": "main",
+    "path": ".claude/skills/psx-horror-style",
+    "category": "블렌더",
+    "topic": "아트 스타일",
+    "tags": [
+      "Blender",
+      "아트 스타일"
+    ],
+    "summary": "PS1 시대풍 공포 아트 방향을 잡습니다.",
+    "description": "로우폴리, 아핀 텍스처, 제한된 색 깊이, 안개, 심리 공포 연출을 조합합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "레트로 공포 게임 에셋이 필요할 때"
+    ],
+    "howTo": [
+      "BlenderMCP 애드온으로 실행 중인 Blender에 연결해 사용합니다.",
+      "작업을 시작할 때 `blender-director`를 먼저 쓰면 필요한 전문 스킬로 이어 줍니다."
+    ],
+    "examples": [
+      "\"PS1 공포 게임 느낌의 집 내부를 만들어 줘\"",
+      "\"안개와 저해상도 텍스처로 분위기를 내 줘\""
+    ],
+    "repoStars": 10620
+  },
+  {
+    "id": "composio-community-opencode-skills--skills-blender-python-integration",
+    "name": "blender-python-integration",
+    "repo": "composio-community/opencode-skills",
+    "branch": "master",
+    "path": "skills/blender-python-integration",
+    "category": "블렌더",
+    "topic": "기본·스크립트",
+    "tags": [
+      "Blender",
+      "기본·스크립트"
+    ],
+    "summary": "Claude로 Blender Python 스크립트를 만들어 3D 작업을 자동화하는 워크플로입니다.",
+    "description": "절차적 장면, 애니메이션, 에셋을 Blender 안에서 스크립트로 만드는 순서를 안내합니다. Blender 경험이 적어도 따라갈 수 있게 구성되어 있습니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "Blender를 잘 몰라도 스크립트로 장면을 만들고 싶을 때"
+    ],
+    "howTo": [
+      "작업 순서를 안내하는 워크플로 문서입니다. Claude가 Blender Python 스크립트를 작성해 주면 Blender에서 실행합니다."
+    ],
+    "examples": [
+      "\"Blender에서 실행할 도시 생성 스크립트를 만들어 줘\"",
+      "\"구 100개가 물결치는 애니메이션 스크립트를 짜 줘\""
+    ],
+    "repoStars": 23
+  },
+  {
+    "id": "composio-community-opencode-skills--skills-blender-geometry-nodes",
+    "name": "blender-geometry-nodes",
+    "repo": "composio-community/opencode-skills",
+    "branch": "master",
+    "path": "skills/blender-geometry-nodes",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "지오메트리 노드로 절차적 시스템을 만드는 워크플로입니다.",
+    "description": "절차적 재질, 노드 기반 모델링, 비파괴 생성 기법을 단계별로 안내합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "지오메트리 노드를 처음 써 볼 때"
+    ],
+    "howTo": [
+      "작업 순서를 안내하는 워크플로 문서입니다. Claude가 Blender Python 스크립트를 작성해 주면 Blender에서 실행합니다."
+    ],
+    "examples": [
+      "\"지오메트리 노드로 절차적 건물을 만드는 과정을 안내해 줘\"",
+      "\"노드 기반으로 타일 바닥을 만들어 줘\""
+    ],
+    "repoStars": 23
+  },
+  {
+    "id": "composio-community-opencode-skills--skills-blender-hard-surface-modeling",
+    "name": "blender-hard-surface-modeling",
+    "repo": "composio-community/opencode-skills",
+    "branch": "master",
+    "path": "skills/blender-hard-surface-modeling",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "정밀한 하드서피스 모델을 만드는 워크플로입니다.",
+    "description": "깨끗한 토폴로지, 서브디비전 작업, 베벨 시스템 같은 제작용 모델링 기법을 안내합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "하드서피스 모델링 순서를 익히고 싶을 때"
+    ],
+    "howTo": [
+      "작업 순서를 안내하는 워크플로 문서입니다. Claude가 Blender Python 스크립트를 작성해 주면 Blender에서 실행합니다."
+    ],
+    "examples": [
+      "\"하드서피스로 헤드폰을 만드는 순서를 안내해 줘\"",
+      "\"서브디비전에 맞는 토폴로지로 다시 잡아 줘\""
+    ],
+    "repoStars": 23
+  },
+  {
+    "id": "composio-community-opencode-skills--skills-blender-rigging-animation",
+    "name": "blender-rigging-animation",
+    "repo": "composio-community/opencode-skills",
+    "branch": "master",
+    "path": "skills/blender-rigging-animation",
+    "category": "블렌더",
+    "topic": "리깅·애니메이션",
+    "tags": [
+      "Blender",
+      "리깅·애니메이션"
+    ],
+    "summary": "캐릭터 리깅부터 간단한 애니메이션 렌더까지 이어지는 워크플로입니다.",
+    "description": "Blender 설정, 캐릭터 리깅, 간단한 애니메이션 제작, 렌더된 결과물까지 한 번에 안내합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "리깅과 애니메이션을 처음부터 끝까지 한 번 해 볼 때"
+    ],
+    "howTo": [
+      "작업 순서를 안내하는 워크플로 문서입니다. Claude가 Blender Python 스크립트를 작성해 주면 Blender에서 실행합니다."
+    ],
+    "examples": [
+      "\"이 캐릭터를 리깅하고 손 흔드는 애니메이션을 만들어 줘\"",
+      "\"리깅부터 렌더까지 단계별로 진행해 줘\""
+    ],
+    "repoStars": 23
+  },
+  {
+    "id": "cbevss-claude-blender-python--root",
+    "name": "blender-python",
+    "repo": "cbevss/claude-blender-python",
+    "branch": "main",
+    "path": "",
+    "category": "블렌더",
+    "topic": "기본·스크립트",
+    "tags": [
+      "Blender",
+      "기본·스크립트"
+    ],
+    "summary": "화면 없이 실행하는 Blender bpy 자동화 스크립트를 작성하고 고칩니다.",
+    "description": "data API와 오퍼레이터의 선택, temp_override, depsgraph, 드라이버, 핸들러, 로그와 종료 코드가 있는 일괄 작업, 4.x→5.x 포팅을 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "UI에서는 되는데 명령줄에서는 실패하는 스크립트를 고칠 때",
+      "Blender를 올린 뒤 스크립트가 AttributeError를 낼 때"
+    ],
+    "howTo": [
+      "오류가 나도 종료 코드 0으로 끝나는 문제를 막아, 실패하면 실패로 보고하는 스크립트를 만듭니다.",
+      "Cycles 셰이더나 렌더 설정 자체는 다루지 않습니다."
+    ],
+    "examples": [
+      "\"이 스크립트가 headless에서 poll() 오류가 나. 고쳐 줘\"",
+      "\"4.2용 스크립트를 5.x에서 돌아가게 포팅해 줘\""
+    ],
+    "repoStars": 0
+  },
+  {
+    "id": "levybytes-ai-skill-blender--root",
+    "name": "blender",
+    "repo": "LevyBytes/AI-SKILL-blender",
+    "branch": "main",
+    "path": "",
+    "category": "블렌더",
+    "topic": "기본·스크립트",
+    "tags": [
+      "Blender",
+      "기본·스크립트"
+    ],
+    "summary": "Blender 5.1 매뉴얼과 bpy Python API 참고 자료를 담은 스킬입니다.",
+    "description": ".blend 파일, bpy 스크립팅, 오퍼레이터, 애드온, 애니메이션, 리깅, 모델링, 노드, 재질, UV, 렌더링, 컴포지팅, 비디오 편집 전반의 참고 문서로 연결합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "Blender 기능이나 API를 정확한 문서에 근거해 답해야 할 때"
+    ],
+    "howTo": [
+      "작업 종류에 맞는 참고 문서를 골라 여는 안내 역할을 합니다.",
+      "Blender가 아닌 다른 3D 프로그램이나 일반 Python에는 쓰지 않습니다."
+    ],
+    "examples": [
+      "\"Blender 5.1에서 액션 슬롯을 스크립트로 다루는 방법을 알려 줘\"",
+      "\"이 오퍼레이터의 인자를 문서에서 확인해 줘\""
+    ],
+    "repoStars": 9
+  },
+  {
+    "id": "thanhdongnguyen-blender-skill--blender-cli",
+    "name": "blender-cli",
+    "repo": "thanhdongnguyen/Blender-Skill",
+    "branch": "main",
+    "path": "blender-cli",
+    "category": "블렌더",
+    "topic": "기본·스크립트",
+    "tags": [
+      "Blender",
+      "기본·스크립트"
+    ],
+    "summary": "기능 목록과 오프라인 API 자료에 근거해 Blender CLI 작업을 구현합니다.",
+    "description": "함께 들어 있는 기능 카탈로그에서 먼저 가능한 작업을 찾고, 오프라인 Python API 자료로 확인한 뒤 구현합니다. 모델의 기억에만 의존한 Blender 정보는 쓰지 않습니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "명령줄로 Blender 작업을 자동화할 때",
+      "API를 추측하지 않고 근거를 확인해 구현하고 싶을 때"
+    ],
+    "howTo": [
+      "저장소 안의 `blender-cli` 폴더가 스킬입니다."
+    ],
+    "examples": [
+      "\"명령줄로 이 .blend를 렌더하는 작업을 구현해 줘\"",
+      "\"이 작업이 Blender CLI로 가능한지 카탈로그에서 확인해 줘\""
+    ],
+    "repoStars": 12
+  },
+  {
+    "id": "jithinolickal-blender--skills-blender",
+    "name": "blender",
+    "repo": "jithinolickal/blender",
+    "branch": "main",
+    "path": "skills/blender",
+    "category": "블렌더",
+    "topic": "모델링",
+    "tags": [
+      "Blender",
+      "모델링"
+    ],
+    "summary": "MCP로 Blender에서 3D 모델과 파라메트릭 디자인을 만듭니다.",
+    "description": "3D 모델, 파라메트릭 디자인, 가구, 건축 요소 등을 Blender MCP 도구로 만듭니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "치수를 바꿔 가며 가구나 건축 요소를 설계할 때"
+    ],
+    "howTo": [
+      "Blender MCP 도구가 연결되어 있어야 합니다."
+    ],
+    "examples": [
+      "\"폭 120cm 책상을 파라메트릭으로 설계해 줘\"",
+      "\"선반 개수를 바꿀 수 있는 책장을 만들어 줘\""
+    ],
+    "repoStars": 15
+  },
+  {
+    "id": "cuppacodes-blender-skill--root",
+    "name": "blender",
+    "repo": "cuppacodes/blender-skill",
+    "branch": "main",
+    "path": "",
+    "category": "블렌더",
+    "topic": "게임 에셋·내보내기",
+    "tags": [
+      "Blender",
+      "게임 에셋·내보내기"
+    ],
+    "summary": "Blender 5.x 작업 전반과 GTA V용 Sollumz 에셋 정보를 담은 스킬입니다.",
+    "description": "모델링, 재질, 렌더, UV, 베이킹, 내보내기를 다루고, GTA V 모델에 필요한 Sollumz 규칙(텍스처 이름, 셰이더 재질, 버텍스 그룹, gen8/gen9 내보내기)을 포함합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "GTA V용 모드 에셋을 Blender로 만들 때",
+      "4.x 이후 바뀐 bpy API 때문에 스크립트가 깨질 때"
+    ],
+    "howTo": [
+      "실행 중인 Blender에 MCP 애드온으로 먼저 연결하고, 안 되면 headless bpy 스크립트로 진행합니다.",
+      "라이선스는 GPL-3.0입니다."
+    ],
+    "examples": [
+      "\"이 모델을 Sollumz 규칙에 맞게 GTA V용으로 준비해 줘\"",
+      "\"게임에서 모델이 분홍색으로 나와. 원인을 찾아 줘\""
+    ],
+    "repoStars": 2
+  },
+  {
+    "id": "kajisho5-blender-skill--root",
+    "name": "blender-skill",
+    "repo": "kajisho5/blender-skill",
+    "branch": "main",
+    "path": "",
+    "category": "블렌더",
+    "topic": "게임 에셋·내보내기",
+    "tags": [
+      "Blender",
+      "게임 에셋·내보내기"
+    ],
+    "summary": "로컬 Blender로 3D 에셋을 검사, 변환, 최적화, 렌더, 베이크, 검증합니다.",
+    "description": "glb/gltf, fbx, obj, stl, usd, ply, abc, .blend를 다룹니다. 삼각형 수와 텍스처 해상도를 줄이고, 맵을 굽고, 썸네일·턴테이블·4면 시트를 렌더하며, 엔진 기준에 맞는지 확인합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "받은 3D 파일을 다른 형식으로 바꾸거나 가볍게 만들 때",
+      "에셋 미리보기 이미지가 필요할 때"
+    ],
+    "howTo": [
+      "컴퓨터에 설치된 Blender를 화면 없이 실행합니다."
+    ],
+    "examples": [
+      "\"이 FBX를 GLB로 바꾸고 삼각형을 절반으로 줄여 줘\"",
+      "\"이 모델의 4면 시트 이미지를 렌더해 줘\""
+    ],
+    "repoStars": 7
+  },
+  {
+    "id": "freshtechbro-claudedesignskills--.claude-skills-blender-web-pipeline",
+    "name": "blender-web-pipeline",
+    "repo": "freshtechbro/claudedesignskills",
+    "branch": "main",
+    "path": ".claude/skills/blender-web-pipeline",
+    "category": "블렌더",
+    "topic": "게임 에셋·내보내기",
+    "tags": [
+      "Blender",
+      "게임 에셋·내보내기"
+    ],
+    "summary": "Blender 모델과 애니메이션을 웹용 glTF로 내보내는 워크플로입니다.",
+    "description": "Three.js나 Babylon.js에 쓸 에셋 최적화, 모델 압축, 텍스처 베이킹, Python 일괄 처리를 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "웹사이트에 올릴 3D 모델을 준비할 때"
+    ],
+    "howTo": [
+      "저장소의 `.claude/skills/blender-web-pipeline` 폴더가 스킬입니다."
+    ],
+    "examples": [
+      "\"이 모델을 Three.js용 glTF로 최적화해서 내보내 줘\"",
+      "\"폴더의 모델을 전부 웹용으로 일괄 변환하는 스크립트를 만들어 줘\""
+    ],
+    "repoStars": 1618
+  },
+  {
+    "id": "majidmanzarpour-blender-game-skills--skills-blender-image-to-3d",
+    "name": "blender-image-to-3d",
+    "repo": "majidmanzarpour/blender-game-skills",
+    "branch": "main",
+    "path": "skills/blender-image-to-3d",
+    "category": "블렌더",
+    "topic": "이미지→3D",
+    "tags": [
+      "Blender",
+      "이미지→3D"
+    ],
+    "summary": "참고 이미지로 게임용 3D 에셋을 단계별로 만듭니다.",
+    "description": "콘셉트 아트, 사진, 턴어라운드, 스케치를 보고 캐릭터, 크리처, 건축물, 차량, 소품을 만듭니다. 단계마다 렌더한 결과를 참고 이미지와 비교해 통과해야 다음으로 넘어갑니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "콘셉트 아트와 같은 모양의 게임 에셋을 만들 때",
+      "결과가 참고 이미지와 얼마나 맞는지 확인하며 진행하고 싶을 때"
+    ],
+    "howTo": [
+      "씬 보정, 참고 카메라에 맞춘 확인 렌더, 실루엣 측정, 베이킹, GLB/FBX 내보내기용 bpy 스크립트가 들어 있습니다."
+    ],
+    "examples": [
+      "\"이 콘셉트 아트대로 게임용 검을 만들어 줘\"",
+      "\"이 턴어라운드 시트로 캐릭터를 모델링하고 리깅까지 해 줘\""
+    ],
+    "repoStars": 414
+  },
+  {
+    "id": "promptbyprompt-claude-blender-skill--skill",
+    "name": "blender-scene-builder",
+    "repo": "promptbyprompt/claude-blender-skill",
+    "branch": "main",
+    "path": "skill",
+    "category": "블렌더",
+    "topic": "조명·렌더·카메라",
+    "tags": [
+      "Blender",
+      "조명·렌더·카메라"
+    ],
+    "summary": "Python으로 Blender 장면을 처음부터 만들고 렌더합니다.",
+    "description": "디오라마, 제품 샷, 건축, 인테리어 장면을 만들고 정지 이미지, 턴테이블, 플라이스루로 렌더합니다. 버전마다 장면 보고서와 렌더로 확인한 뒤 완료로 처리합니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "설명만으로 3D 장면과 카메라 애니메이션을 만들 때",
+      "다른 컴퓨터의 Blender로 렌더를 돌릴 때"
+    ],
+    "howTo": [
+      "`skill/scripts/blender_run.py`가 headless Blender를 이 컴퓨터나 ssh로 연결한 다른 컴퓨터에서 실행하고 렌더와 로그를 돌려줍니다.",
+      "스킬 폴더 이름은 `blender-scene-builder`여야 합니다."
+    ],
+    "examples": [
+      "\"상하이 타워가 있는 도시 디오라마를 만들고 플라이스루를 렌더해 줘\"",
+      "\"이 제품의 턴테이블 장면을 만들어 줘\""
+    ],
+    "repoStars": 1
+  },
+  {
+    "id": "ethanplusai-blender-skill--skills-blender",
+    "name": "blender",
+    "repo": "ethanplusai/blender-skill",
+    "branch": "main",
+    "path": "skills/blender",
+    "category": "블렌더",
+    "topic": "조명·렌더·카메라",
+    "tags": [
+      "Blender",
+      "조명·렌더·카메라"
+    ],
+    "summary": "시각 브리프를 참고 이미지, 편집 가능한 3D 장면, 완성 샷으로 만드는 아트 디렉션 스킬입니다.",
+    "description": "사실적인 정지 이미지, 제품, 환경, 캐릭터, 시네마틱 샷, 단편 영상을 연출하고 제작합니다. 스토리보드, 참고 이미지 생성, 사진과 맞추기, 어색한 조명 고치기도 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "머릿속 이미지를 완성된 샷으로 만들 때",
+      "사진과 같은 분위기의 3D 장면이 필요할 때"
+    ],
+    "howTo": [
+      "컴퓨터에 Blender가 설치되어 있고 `blender` 명령을 쓸 수 있어야 합니다. 영상에는 ffmpeg와 ffprobe가 필요합니다.",
+      "설치: `npx skills add ethanplusai/blender-skill`"
+    ],
+    "examples": [
+      "\"비 오는 밤 골목의 시네마틱 샷을 만들어 줘\"",
+      "\"이 사진과 같은 구도와 조명으로 장면을 만들어 줘\""
+    ],
+    "repoStars": 25
+  },
+  {
+    "id": "disturbedmediagroup-claude-animation-skill--root",
+    "name": "animation-direction",
+    "repo": "DisturbedMediaGroup/claude-animation-skill",
+    "branch": "master",
+    "path": "",
+    "category": "블렌더",
+    "topic": "제품 영상",
+    "tags": [
+      "Blender",
+      "제품 영상"
+    ],
+    "summary": "영화 촬영 원칙에 따라 Blender 3D 애니메이션을 연출하고 만듭니다.",
+    "description": "제품·히어로 샷, 피사체를 화면에 유지하는 카메라 움직임, 렌즈와 강제 원근 계산, F-커브 타이밍, 하드서피스 물체에 적용한 애니메이션 12원칙을 다룹니다.",
+    "addedAt": "2027-01-01",
+    "useCases": [
+      "제품 소개 영상의 카메라와 타이밍을 잡을 때",
+      "턴테이블, 공개, 달리 줌 같은 움직임을 만들 때"
+    ],
+    "howTo": [
+      "검증된 bpy 라이브러리가 함께 들어 있어 Claude 없이 스크립트만 쓸 수도 있습니다."
+    ],
+    "examples": [
+      "\"이 제품의 히어로 샷을 달리 줌으로 연출해 줘\"",
+      "\"제품이 떨어져 착지하는 애니메이션의 타이밍을 잡아 줘\""
+    ],
+    "repoStars": 15
   }
 ];

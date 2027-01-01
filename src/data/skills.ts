@@ -1,6 +1,6 @@
 import { CATALOG } from './catalog';
 
-export type Category = '개발' | '코드 분석' | '작업 정리·공유' | '콘텐츠 제작';
+export type Category = '개발' | '코드 분석' | '작업 정리·공유' | '콘텐츠 제작' | '블렌더';
 
 export interface Skill {
   /** URL에 쓰는 고유 값. `<owner>-<repo>--<path>` 형식 */
@@ -37,7 +37,7 @@ export interface Skill {
   addedAt: string;
 }
 
-export const CATEGORIES: Category[] = ['개발', '코드 분석', '작업 정리·공유', '콘텐츠 제작'];
+export const CATEGORIES: Category[] = ['개발', '코드 분석', '작업 정리·공유', '콘텐츠 제작', '블렌더'];
 
 /** 카테고리별 주제. 필터에 이 순서로 표시합니다. */
 export const TOPICS: Record<Category, string[]> = {
@@ -45,6 +45,18 @@ export const TOPICS: Record<Category, string[]> = {
   '코드 분석': ['아키텍처 분석', '코드 스타일 분석', '리뷰'],
   '작업 정리·공유': ['일정관리', '작업관리', '리포팅', '메신저'],
   '콘텐츠 제작': ['영상'],
+  블렌더: [
+    '기본·스크립트',
+    '모델링',
+    '재질·텍스처',
+    '리깅·애니메이션',
+    '조명·렌더·카메라',
+    '시뮬레이션·효과',
+    '게임 에셋·내보내기',
+    '이미지→3D',
+    '제품 영상',
+    '아트 스타일',
+  ],
 };
 
 /** 카테고리별 표시 색. 카드 왼쪽 선과 점에 사용합니다. */
@@ -53,6 +65,7 @@ export const CATEGORY_COLOR: Record<Category, string> = {
   '코드 분석': '#e6a96b',
   '작업 정리·공유': '#86cda4',
   '콘텐츠 제작': '#d49ad6',
+  블렌더: '#6fcfd0',
 };
 
 /** Anthropic이 운영하는 저장소. 출처 표시에 사용합니다. */
@@ -79,7 +92,9 @@ export function getSkill(id: string): Skill | undefined {
 }
 
 export function githubUrl(skill: Skill): string {
-  return `https://github.com/${skill.repo}/tree/${skill.branch}/${skill.path}`;
+  // 저장소 최상위가 곧 스킬인 경우 path가 비어 있습니다.
+  const base = `https://github.com/${skill.repo}`;
+  return skill.path ? `${base}/tree/${skill.branch}/${skill.path}` : base;
 }
 
 /** 큰 수를 '139만', '9.3만'처럼 줄여 표시합니다. */
